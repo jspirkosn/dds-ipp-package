@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_snc_dds_person_0_life_area</collection>
+        <condition/>
+        <description>Spec section 3 rule 2. Warn-only SMART-IE heuristics on desired_outcome. Writes smart_ie_warnings and an info message. Never aborts.</description>
+        <execute_function>false</execute_function>
+        <filter_condition table="x_snc_dds_person_0_life_area">desired_outcomeISNOTEMPTY<item endquery="false" field="desired_outcome" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Life Area Rule 2 - SMART-IE Review (warn</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous) {
+    // ------------------------------------------------------------------
+    // RULE 2 IS WARN-ONLY. Do not add current.setAbortAction(true) here.
+    // Spec section 3 rule 2: SMART-IE feedback must never block a save.
+    // ------------------------------------------------------------------
+
+    var outcome = current.getValue('desired_outcome') || '';
+    if (!outcome) {
+        current.setValue('smart_ie_warnings', '');
+        return;
+    }
+
+    var lower = ('' + outcome).toLowerCase();
+
+    // Punctuation-stripped and space-padded so whole-word / phrase matching
+    // works with a plain indexOf and never matches a substring of a word.
+    var padded = ' ' + lower.replace(/[^a-z0-9]+/g, ' ') + ' ';
+
+    function containsAny(terms) {
+        for (var i = 0; i < terms.length; i++) {
+            if (padded.indexOf(' ' + terms[i] + ' ') > -1) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    var warnings = [];
+
+    // S - Specific: very short outcomes are usually too vague to act on.
+    if (outcome.length < 40) {
+        warnings.push(
+            'Specific: the desired outcome is only ' + outcome.length +
+            ' characters. Consider describing what will actually happen, and for whom.'
+        );
+    }
+
+    // M - Measurable: look for a digit, a percent sign, or a measurement word.
+    var measurementWords = [
+        'times', 'time', 'hours', 'hour', 'days', 'day', 'week', 'weeks',
+        'month', 'months', 'percent', 'sessions', 'session', 'visits', 'visit'
+    ];
+    var hasMeasure = /[0-9]/.test(outcome) || lower.indexOf('%') > -1 || containsAny(measurementWords);
+    if (!hasMeasure) {
+        warnings.push(
+            'Measurable: no amount or frequency found. Consider adding how much or how often ' +
+            '(for example a number, or words like times, hours, days, week, month, percent, sessions, visits).'
+        );
+    }
+
+    // A - Achievable: vague hedging language suggests the outcome is not yet agreed.
+    var hedgingWords = ['maybe', 'hopefully', 'someday', 'try to'];
+    if (containsAny(hedgingWords)) {
+        warnings.push(
+            'Achievable: the outcome contains hedging language (maybe, hopefully, someday, try to). ' +
+            'Consider rewording it as something the person and their team have agreed will happen.'
+        );
+    }
+
+    // R - Relevant: an outcome with no life area type is not anchored to a need.
+    if (!current.getValue('life_area_type')) {
+        warnings.push('Relevant: no life area type is selected, so this outcome is not tied to a life area.');
+    }
+
+    // T - Time-bound: look for date-like text or a timeframe word.
+    var timeframeWords = [
+        'by', 'within', 'before', 'month', 'months', 'year', 'years',
+        'quarter', 'quarters', 'week', 'weeks', 'date', 'dates'
+    ];
+    var hasTimeframe = /[0-9]{4}-[0-9]{2}-[0-9]{2}/.test(outcome) || containsAny(timeframeWords);
+    if (!hasTimeframe) {
+        warnings.push(
+            'Time-bound: no timeframe found. Consider saying when this will happen ' +
+            '(for example by a date, or within a number of weeks or months).'
+        );
+    }
+
+    // I - Inclusive: does the outcome involve the wider community or other people?
+    var inclusiveWords = ['community', 'peers', 'friends', 'with others', 'group', 'groups', 'neighbors', 'neighbours'];
+    if (!containsAny(inclusiveWords)) {
+        warnings.push(
+            'Inclusive: no mention of the community, peers or doing things with other people. ' +
+            'Consider whether this outcome can happen alongside people without disabilities.'
+        );
+    }
+
+    // E - Equitable: does the outcome reflect the person's own choice and access?
+    var equitableWords = ['choice', 'choices', 'prefers', 'preferred', 'preference', 'access', 'own decision', 'own decisions'];
+    if (!containsAny(equitableWords)) {
+        warnings.push(
+            "Equitable: no mention of the person's choice, preference or access. " +
+            'Consider recording what the person chose and what access they need.'
+        );
+    }
+
+    if (warnings.length > 0) {
+        var numbered = [];
+        for (var w = 0; w < warnings.length; w++) {
+            numbered.push((w + 1) + '. ' + warnings[w]);
+        }
+        current.setValue('smart_ie_warnings', numbered.join('\n'));
+        gs.addInfoMessage(
+            'SMART-IE review: ' + warnings.length + ' suggestion(s) for this desired outcome. ' +
+            'See the SMART-IE review warnings field. These are suggestions only - the life area has been saved.'
+        );
+    } else {
+        // Nothing flagged: clear any warnings left over from a previous save.
+        current.setValue('smart_ie_warnings', '');
+        gs.addInfoMessage('SMART-IE review: no suggestions for this desired outcome.');
+    }
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 05:26:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c0e027133f97471bba56a937a29949fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Life Area Rule 2 - SMART-IE Review (warn only)</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_script_c0e027133f97471bba56a937a29949fa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 05:26:06</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=c0e027133f97471bba56a937a29949fa"/>
+</record_update>

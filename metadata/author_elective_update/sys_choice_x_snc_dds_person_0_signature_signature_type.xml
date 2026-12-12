@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="signature_type" table="x_snc_dds_person_0_signature" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>signature_type</element>
+            <name>x_snc_dds_person_0_signature</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:26:05</sys_created_on>
+            <sys_id>6b50064433a048dab8c37685fc4b2eca</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>signature_type</sys_name>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_choice_x_snc_dds_person_0_signature_signature_type</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:26:05</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>signature_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Individual</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_signature</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4c86eb8c14e845dcb857e2a260ef047d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:01</sys_updated_on>
+            <value>individual</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>signature_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Conservator</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_signature</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b611dc52e5214efeaff467f3bf5dd759</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:01</sys_updated_on>
+            <value>conservator</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>signature_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Parent or legal representative (minor)</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_signature</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3e9bb8e5b3304c1887a7661bcd2a2a73</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:01</sys_updated_on>
+            <value>parent_legal_rep</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>signature_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Regional center service coordinator or authorized representative</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_signature</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f899ef429c4e4cb8a0eb5a4cfbcfc2a1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:01</sys_updated_on>
+            <value>rc_coordinator</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>signature_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Other provider</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_signature</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>18aab210ecbc467486dd1cb80146ebcf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:01</sys_updated_on>
+            <value>other_provider</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

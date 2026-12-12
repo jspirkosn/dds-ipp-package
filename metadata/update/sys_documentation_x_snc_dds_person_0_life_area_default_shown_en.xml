@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="default_shown" label="Shown by default" language="en" table="x_snc_dds_person_0_life_area">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>default_shown</element>
+            <help/>
+            <hint/>
+            <label>Shown by default</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_life_area</name>
+            <plural>Shown by defaults</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:25:10</sys_created_on>
+            <sys_id>89255061eceb4e00b9e4dd83907f2e43</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Shown by default</sys_name>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_dds_person_0_life_area_default_shown_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:25:10</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

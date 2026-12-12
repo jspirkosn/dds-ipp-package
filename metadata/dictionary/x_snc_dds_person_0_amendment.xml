@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="572e3c8d3b8f4b86a8f52db95c2eeeec" label="IPP Amendment" name="x_snc_dds_person_0_amendment" type="collection">
+        <element label="Amendment date" mandatory="true" max_length="40" name="amendment_date" type="glide_date"/>
+        <element label="Reason" mandatory="true" max_length="4000" name="reason" type="multi_two_lines"/>
+        <element label="Changed sections" max_length="1000" name="changed_sections" type="multi_two_lines"/>
+        <element label="IPP" mandatory="true" max_length="32" name="ipp" reference="x_snc_dds_person_0_ipp" reference_cascade_rule="delete" type="reference"/>
+        <element label="Amended by" max_length="32" name="amended_by" reference="sys_user" type="reference"/>
+        <element label="Attachment B amendment form completed" max_length="0" name="amendment_form_completed" type="boolean"/>
+        <index name="index">
+            <element name="amended_by"/>
+        </index>
+        <index name="index2">
+            <element name="ipp"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description/>
+        <display_name>Record Update</display_name>
+        <inputs/>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>5</order>
+        <step_config display_value="Record Update">17a72288df60220062fe6c7a4df26397</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 13:49:25</sys_created_on>
+        <sys_id>2ddd67bf901f4d5f9d47ce2ee0c4cd92</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Record Update</sys_name>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_atf_step_2ddd67bf901f4d5f9d47ce2ee0c4cd92</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 13:49:25</sys_updated_on>
+        <table>x_snc_dds_person_0_ipp</table>
+        <test display_value="Rule 9 blocks Active until required signatures are signed">c12a02046a7a4f6a825f79d5811d406e</test>
+        <timeout/>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="delete_multiple" query="document_key=2ddd67bf901f4d5f9d47ce2ee0c4cd92"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>2ddd67bf901f4d5f9d47ce2ee0c4cd92</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:32:22</sys_created_on>
+        <sys_id>824913b0a9e643728751f455aea8b6a3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:32:22</sys_updated_on>
+        <value>record_successfully_updated</value>
+        <variable display_value="Assert type">334b7bb7675003007ba405225685ef72</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>2ddd67bf901f4d5f9d47ce2ee0c4cd92</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:32:22</sys_created_on>
+        <sys_id>8e51d4bbd8824ae7addafe7c10d6a2a8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:32:22</sys_updated_on>
+        <value>x_snc_dds_person_0_ipp</value>
+        <variable display_value="Table">53fb0f535320220002c6435723dc34ec</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>2ddd67bf901f4d5f9d47ce2ee0c4cd92</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:32:22</sys_created_on>
+        <sys_id>a9760b7137d344a9833ae02c156cf006</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:32:22</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Enforce security">46dbcb535320220002c6435723dc3409</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>2ddd67bf901f4d5f9d47ce2ee0c4cd92</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:32:22</sys_created_on>
+        <sys_id>c9bc483bae0a4d3da016c02b39eb3105</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:32:22</sys_updated_on>
+        <value>ipp_status=meeting_complete^EQ</value>
+        <variable display_value="Field values">bc4c43935320220002c6435723dc34a2</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>2ddd67bf901f4d5f9d47ce2ee0c4cd92</document_key>
+        <order>300</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:32:22</sys_created_on>
+        <sys_id>d52002c7c4404b7a97ad763b4bc9d89b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:32:22</sys_updated_on>
+        <value>{{step['0be162c83fc34bb588aa4007085b2d93'].record_id}}</value>
+        <variable display_value="Record">501c8f535320220002c6435723dc34da</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=2ddd67bf901f4d5f9d47ce2ee0c4cd92"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record_id</field>
+        <id>2ddd67bf901f4d5f9d47ce2ee0c4cd92</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:32:23</sys_created_on>
+        <sys_id>e708f04b8ac34369a2af2314924e2d81</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:32:23</sys_updated_on>
+        <table>var__m_atf_input_variable_17a72288df60220062fe6c7a4df26397</table>
+        <value>{{step['0be162c83fc34bb588aa4007085b2d93'].record_id}}</value>
+    </sys_element_mapping>
+</record_update>

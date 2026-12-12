@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Your Plan" section_id="855bedb487624536a8f3b7e05186ac73" sys_domain="global" table="x_snc_dds_person_0_ipp" version="3" view="dds_self_service">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:11</sys_created_on>
+            <sys_id>be8df05e6e344ee2a2b38bde7ef41cee</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Your Plan" display_value="Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">855bedb487624536a8f3b7e05186ac73</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:11</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>number</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:11</sys_created_on>
+            <sys_id>45f9ac5443724442b02baed211bae2c0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Your Plan" display_value="Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">855bedb487624536a8f3b7e05186ac73</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>legal_name</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:11</sys_created_on>
+            <sys_id>6799a81bbf764d858adf5e4378c46929</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Your Plan" display_value="Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">855bedb487624536a8f3b7e05186ac73</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>preferred_name</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:11</sys_created_on>
+            <sys_id>f622a223db69443b976eff137cbd4826</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Your Plan" display_value="Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">855bedb487624536a8f3b7e05186ac73</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>date_of_birth</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:11</sys_created_on>
+            <sys_id>8cb87e354ff14d8c9a59986511dcf069</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Your Plan" display_value="Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">855bedb487624536a8f3b7e05186ac73</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>uci_number</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:11</sys_created_on>
+            <sys_id>e8702d182c214d5ca546b49cb7d9ece5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Your Plan" display_value="Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">855bedb487624536a8f3b7e05186ac73</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>preferred_language</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:11</sys_created_on>
+            <sys_id>046bb5e6746048aba782e45801a39729</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Your Plan" display_value="Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">855bedb487624536a8f3b7e05186ac73</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:11</sys_created_on>
+            <sys_id>0baf51d791a141539f0be3a322295bdf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Your Plan" display_value="Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">855bedb487624536a8f3b7e05186ac73</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:11</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>copy_language</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:11</sys_created_on>
+            <sys_id>b0e3eb04cfdf4ab5997bbf9c2a63ddf0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Your Plan" display_value="Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">855bedb487624536a8f3b7e05186ac73</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ipp_type</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:11</sys_created_on>
+            <sys_id>94902806f21f40a1b3feeb22cddc079a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Your Plan" display_value="Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">855bedb487624536a8f3b7e05186ac73</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ipp_meeting_date</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:11</sys_created_on>
+            <sys_id>4e92e8b84dbe45348d7d2c9fff58156c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Your Plan" display_value="Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">855bedb487624536a8f3b7e05186ac73</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>next_review_date</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:11</sys_created_on>
+            <sys_id>db937aea67a34a60a310b151ce47545c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Your Plan" display_value="Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">855bedb487624536a8f3b7e05186ac73</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ipp_status</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:11</sys_created_on>
+            <sys_id>856b6cae1e3c453fa781bbf788a3c8ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Your Plan" display_value="Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">855bedb487624536a8f3b7e05186ac73</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:11</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:11</sys_created_on>
+            <sys_id>e8257c4acf9d4ee2bdea9ea38b6bd5a7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Your Plan" display_value="Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">855bedb487624536a8f3b7e05186ac73</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:11</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Your Plan</caption>
+            <header>false</header>
+            <name>x_snc_dds_person_0_ipp</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:26:17</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>855bedb487624536a8f3b7e05186ac73</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_dds_person_0_ipp</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_ui_section_855bedb487624536a8f3b7e05186ac73</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:26:17</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="DDS Self Service" name="dds_self_service">15af2355f17b46a6893c759a6de6dd73</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

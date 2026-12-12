@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="560093c64fa44e5c8dfcab2626e73fba" label="IPP Settings Exception" name="x_snc_dds_person_0_set_exc" type="collection">
+        <element label="Individual's informed consent" max_length="0" name="individual_consent" type="boolean"/>
+        <element label="Assurance of no harm" max_length="0" name="assurance_of_no_harm" type="boolean"/>
+        <element label="Condition description proportionate to assessed need" max_length="4000" name="condition_description" type="multi_two_lines"/>
+        <element label="Consent date" max_length="40" name="consent_date" type="glide_date"/>
+        <element label="Data collection plan" max_length="4000" name="data_collection_plan" type="multi_two_lines"/>
+        <element label="Less intrusive methods tried" max_length="4000" name="less_intrusive_methods" type="multi_two_lines"/>
+        <element label="Life area" mandatory="true" max_length="32" name="life_area" reference="x_snc_dds_person_0_life_area" reference_cascade_rule="delete" type="reference"/>
+        <element label="Review date" max_length="40" name="review_date" type="glide_date"/>
+        <element label="Time limit" max_length="100" name="time_limit" type="string"/>
+        <element label="Positive interventions tried" max_length="4000" name="positive_interventions" type="multi_two_lines"/>
+        <index name="index">
+            <element name="life_area"/>
+        </index>
+    </element>
+</database>

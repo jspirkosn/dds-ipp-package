@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 05:26:12</sys_created_on>
+        <sys_id>f68badfd9a0f488aad81c9c3f7597f78</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_dds_person_0_service.x_snc_dds_person_0.ipp_supervisor</sys_name>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_security_acl display_value="x_snc_dds_person_0_service">d925c9c050ce4f8f8fb3f3d31e36110f</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_f68badfd9a0f488aad81c9c3f7597f78</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 05:26:12</sys_updated_on>
+        <sys_user_role display_value="x_snc_dds_person_0.ipp_supervisor" name="x_snc_dds_person_0.ipp_supervisor">d280cfcc1d194f9098151253a0f25faf</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

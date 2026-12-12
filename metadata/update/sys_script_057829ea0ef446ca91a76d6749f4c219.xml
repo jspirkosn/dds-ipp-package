@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_snc_dds_person_0_ipp</collection>
+        <condition/>
+        <description>Spec section 3 rule 9. Aborts the move to Active when there are no required signature records, or when a required signature has no date signed.</description>
+        <execute_function>false</execute_function>
+        <filter_condition table="x_snc_dds_person_0_ipp">ipp_statusVALCHANGES<item endquery="false" field="ipp_status" goto="false" newquery="false" operator="VALCHANGES" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>IPP Rule 9 - Required Signatures Before </name>
+        <order>130</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous) {
+    var toStatus = current.getValue('ipp_status');
+    if (toStatus !== 'active') {
+        return;
+    }
+
+    var fromStatus = (previous && previous.getValue) ? previous.getValue('ipp_status') : '';
+    if (fromStatus === 'active') {
+        return;
+    }
+
+    var ippId = current.getUniqueValue();
+    if (!ippId) {
+        return;
+    }
+
+    var typeLabels = {
+        individual: 'Individual',
+        conservator: 'Conservator',
+        parent_legal_rep: 'Parent or legal representative (minor)',
+        rc_coordinator: 'Regional center service coordinator or authorized representative',
+        other_provider: 'Other provider'
+    };
+
+    var signatures = new GlideRecord('x_snc_dds_person_0_signature');
+    if (!signatures.isValid()) {
+        return;
+    }
+    signatures.addQuery('ipp', ippId);
+    signatures.addQuery('required', true);
+    signatures.query();
+
+    var requiredCount = 0;
+    var outstanding = [];
+
+    while (signatures.next()) {
+        requiredCount++;
+        if (!signatures.getValue('date_signed')) {
+            var typeValue = signatures.getValue('signature_type') || '';
+            var typeLabel = typeLabels[typeValue] ? typeLabels[typeValue] : (typeValue || 'Unspecified signature type');
+            var participant = signatures.getValue('participant_name');
+            outstanding.push(participant ? typeLabel + ' - ' + participant : typeLabel);
+        }
+    }
+
+    if (requiredCount === 0) {
+        gs.addErrorMessage(
+            'This IPP cannot become Active because it has no required signature records. ' +
+            'Add the required participant signatures (at minimum the individual and the regional ' +
+            'center service coordinator) before activating the plan.'
+        );
+        current.setAbortAction(true);
+        return;
+    }
+
+    if (outstanding.length > 0) {
+        gs.addErrorMessage(
+            'This IPP cannot become Active until every required signature is signed. ' +
+            'Still outstanding (' + outstanding.length + ' of ' + requiredCount + '): ' +
+            outstanding.join('; ') + '.'
+        );
+        current.setAbortAction(true);
+    }
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 05:26:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>057829ea0ef446ca91a76d6749f4c219</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>IPP Rule 9 - Required Signatures Before Active</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_script_057829ea0ef446ca91a76d6749f4c219</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 05:26:06</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=057829ea0ef446ca91a76d6749f4c219"/>
+</record_update>

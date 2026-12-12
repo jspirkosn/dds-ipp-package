@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>true</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Self-service read of signatures on their own FINAL IPP.</description>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_snc_dds_person_0_signature</name>
+        <operation display_value="read">read</operation>
+        <script><![CDATA[// Self-service read: parent IPP must be FINAL and belong to the requesting user.
+answer = false;
+try {
+    var finalStatuses = ['active', 'amended', 'archived'];
+    var userId = gs.getUserID();
+    var ippId = current ? current.getValue('ipp') : '';
+    if (userId && ippId) {
+        var ippGr = new GlideRecord('x_snc_dds_person_0_ipp');
+        if (ippGr.get(ippId)) {
+            var status = ippGr.getValue('ipp_status');
+            var contactId = ippGr.getValue('contact');
+            if (status && contactId && finalStatuses.indexOf(status) > -1) {
+                // Identity resolution — VERIFIED on this instance: customer_contact
+                // EXTENDS sys_user (super_class = sys_user) and has NO 'user' column,
+                // so a contact sys_id IS a sys_user sys_id. Accept EITHER the contact
+                // sys_id itself or the user identity it resolves to, so the check
+                // works for a customer_contact row or a plain sys_user row.
+                if (contactId == userId) {
+                    answer = true;
+                } else {
+                    var contactGr = new GlideRecord('sys_user');
+                    if (contactGr.get(contactId)) {
+                        var linkedUser = contactGr.isValidField('user') ? contactGr.getValue('user') : '';
+                        if (contactGr.getUniqueValue() == userId || (linkedUser && linkedUser == userId)) {
+                            answer = true;
+                        }
+                    }
+                }
+            }
+        }
+    }
+} catch (e) {
+    gs.warn('[DDS IPP] ACL script error on x_snc_dds_person_0_signature: ' + e);
+    answer = false;
+}]]></script>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 05:26:06</sys_created_on>
+        <sys_id>088a8d597a5a407a9db23fd2103c1aee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_dds_person_0_signature</sys_name>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_security_acl_088a8d597a5a407a9db23fd2103c1aee</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 05:26:06</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>

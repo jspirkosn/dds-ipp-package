@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="emergency_contacts_info" label="Who to contact in an emergency" language="en" table="x_snc_dds_person_0_ipp">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>emergency_contacts_info</element>
+            <help/>
+            <hint/>
+            <label>Who to contact in an emergency</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ipp</name>
+            <plural>Who to contact in an emergencies</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:25:07</sys_created_on>
+            <sys_id>d5d01c4877a647e3a716ddef603a4286</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Who to contact in an emergency</sys_name>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_dds_person_0_ipp_emergency_contacts_info_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:25:07</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

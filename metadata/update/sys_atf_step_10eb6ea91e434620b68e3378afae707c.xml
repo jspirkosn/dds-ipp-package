@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description/>
+        <display_name>Record Insert</display_name>
+        <inputs/>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>3</order>
+        <step_config display_value="Record Insert">14872288df60220062fe6c7a4df26319</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 13:49:24</sys_created_on>
+        <sys_id>10eb6ea91e434620b68e3378afae707c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Record Insert</sys_name>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_atf_step_10eb6ea91e434620b68e3378afae707c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 13:49:24</sys_updated_on>
+        <table>x_snc_dds_person_0_life_area</table>
+        <test display_value="Lifecycle guard blocks Draft straight to Active">6074ed07030d4919ad37d9eea2d7e119</test>
+        <timeout/>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="delete_multiple" query="document_key=10eb6ea91e434620b68e3378afae707c"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>10eb6ea91e434620b68e3378afae707c</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:32:22</sys_created_on>
+        <sys_id>13471df448a5482bb68cb47a30033995</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:32:22</sys_updated_on>
+        <value>x_snc_dds_person_0_life_area</value>
+        <variable display_value="Table">90144b535320220002c6435723dc3488</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>10eb6ea91e434620b68e3378afae707c</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:32:22</sys_created_on>
+        <sys_id>4eeae704e25c43afb37bb8c2c09a1014</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:32:22</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Enforce security">e6e3c7535320220002c6435723dc3496</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>10eb6ea91e434620b68e3378afae707c</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:32:22</sys_created_on>
+        <sys_id>9e8c92b483e84f3b9ec60503fd1e15ae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:32:22</sys_updated_on>
+        <value>record_successfully_inserted</value>
+        <variable display_value="Assert type">9024a37f671003007ba405225685efe5</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>10eb6ea91e434620b68e3378afae707c</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:32:22</sys_created_on>
+        <sys_id>f48526f6f598490b9293e1764bd31ccf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:32:22</sys_updated_on>
+        <value>ipp={{step['4cd9a86b64754047b901bbabfffc73c9'].record_id}}^life_area_type=home_life_housing^desired_outcome=Within 3 months the team will review home supports with community peers 2 times per month, the choice the person made, with access help by 2026-09-01.^EQ</value>
+        <variable display_value="Field values">dd54cf535320220002c6435723dc34fd</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=10eb6ea91e434620b68e3378afae707c"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>field_values</field>
+        <id>10eb6ea91e434620b68e3378afae707c</id>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:32:22</sys_created_on>
+        <sys_id>ca6b70480d914d7a8ccdc89f4ff41955</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:32:22</sys_updated_on>
+        <table>var__m_atf_input_variable_14872288df60220062fe6c7a4df26319</table>
+        <value>ipp={{step['4cd9a86b64754047b901bbabfffc73c9'].record_id}}^life_area_type=home_life_housing^desired_outcome=Within 3 months the team will review home supports with community peers 2 times per month, the choice the person made, with access help by 2026-09-01.^EQ</value>
+    </sys_element_mapping>
+</record_update>

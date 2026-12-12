@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="prompt_category" table="x_snc_dds_person_0_note" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>prompt_category</element>
+            <name>x_snc_dds_person_0_note</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:26:04</sys_created_on>
+            <sys_id>d5d7def1c226493680773f81f070d22b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>prompt_category</sys_name>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_choice_x_snc_dds_person_0_note_prompt_category</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:26:04</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>prompt_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Introduction</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_note</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3b89ec822a8c4bf0a766337c024b3b2d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>introduction</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>prompt_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>How this plan was developed</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_note</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>553efa346d4a4cdfb40117197e037675</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>how_developed</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>prompt_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Vision for the future</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_note</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>998bc7fd4921488d8fc4691a65e1495c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>vision</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>prompt_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Communication</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_note</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ca09d4579b034419996a7d065ccc7285</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>communication</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>prompt_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Decision-making</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_note</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a4451e06d82e4c7294c7e076efabea4d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>decision_making</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>prompt_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Emergency planning</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_note</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ba581515ea264e7ea3439324fa7a8a10</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>emergency_planning</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>prompt_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Life area</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_note</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>7e703f1e2dac484b84e2efe5d82461b4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>life_area</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>prompt_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Services and supports</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_note</name>
+            <sequence>8</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9976d9bc01b44a21b23260b34e84147c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>services_supports</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>prompt_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Acknowledgements</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_note</name>
+            <sequence>9</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8e9c2dcff3ff424eb4eb288005e23746</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>acknowledgements</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>prompt_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Agreement of services</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_note</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>003eef2e55ec474295f04da757e56e8a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>agreement</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>prompt_category</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Other</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_note</name>
+            <sequence>11</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5d798658023c4d3e9293a908fe5e182b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>other</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

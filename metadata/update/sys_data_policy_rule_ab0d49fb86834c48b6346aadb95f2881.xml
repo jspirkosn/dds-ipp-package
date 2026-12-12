@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_data_policy_rule">
+    <sys_data_policy_rule action="INSERT_OR_UPDATE">
+        <disabled>ignore</disabled>
+        <field>amendment_reason</field>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_data_policy_rule</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 05:26:05</sys_created_on>
+        <sys_data_policy display_value="Amendment reason is mandatory for amendment IPPs">fd764e3aadf34a47872534e00aafb81d</sys_data_policy>
+        <sys_id>ab0d49fb86834c48b6346aadb95f2881</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>amendment_reason</sys_name>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_data_policy_rule_ab0d49fb86834c48b6346aadb95f2881</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 05:26:05</sys_updated_on>
+        <table>x_snc_dds_person_0_ipp</table>
+    </sys_data_policy_rule>
+</record_update>

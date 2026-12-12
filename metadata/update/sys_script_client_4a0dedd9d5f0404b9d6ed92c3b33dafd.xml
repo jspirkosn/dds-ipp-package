@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>Self Service view only. Surfaces the preferred language of record and states that a translated copy of the plan is provided in that language. Slice 1 only stores and surfaces the preference - translation of the narrative and translated document output belong to the deferred document-generation work.</description>
+        <field/>
+        <global>false</global>
+        <isolate_script>false</isolate_script>
+        <messages/>
+        <name>IPP Self Service - Preferred Language No</name>
+        <order/>
+        <script><![CDATA[function onLoad() {
+    // Slice 1: surface the stored preference only. No translation happens here;
+    // translated narrative and documents come with the deferred
+    // document-generation work (spec section 6).
+    var language = g_form.getValue('preferred_language');
+
+    if (!language || language === 'english') {
+        return;
+    }
+
+    // Labels for the stored choice values, so the notice reads naturally.
+    // This is a label lookup, NOT a translation of any plan content.
+    var labels = {
+        spanish: 'Spanish',
+        vietnamese: 'Vietnamese',
+        cantonese: 'Cantonese',
+        mandarin: 'Mandarin',
+        korean: 'Korean',
+        tagalog: 'Tagalog',
+        armenian: 'Armenian',
+        farsi: 'Farsi',
+        russian: 'Russian',
+        arabic: 'Arabic',
+        hmong: 'Hmong',
+        japanese: 'Japanese',
+        punjabi: 'Punjabi',
+        asl: 'American Sign Language',
+        other: 'the language recorded on this plan'
+    };
+
+    var label = labels[language] || language;
+
+    g_form.addInfoMessage(
+        'This plan is displayed in the preferred language of record for this person: ' +
+        label +
+        '. A translated copy of the plan is provided in ' +
+        label +
+        '. If anything in this plan is unclear, please contact your service coordinator.'
+    );
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 05:26:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4a0dedd9d5f0404b9d6ed92c3b33dafd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>IPP Self Service - Preferred Language Notice</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_script_client_4a0dedd9d5f0404b9d6ed92c3b33dafd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 05:26:06</sys_updated_on>
+        <table>x_snc_dds_person_0_ipp</table>
+        <type>onLoad</type>
+        <ui_type>10</ui_type>
+        <view>dds_self_service</view>
+    </sys_script_client>
+</record_update>

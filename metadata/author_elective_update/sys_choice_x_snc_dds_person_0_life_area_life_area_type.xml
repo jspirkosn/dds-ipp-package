@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="life_area_type" table="x_snc_dds_person_0_life_area" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>life_area_type</element>
+            <name>x_snc_dds_person_0_life_area</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:26:04</sys_created_on>
+            <sys_id>3b7599562a2f434f96e62428e4344905</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>life_area_type</sys_name>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_choice_x_snc_dds_person_0_life_area_life_area_type</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:26:04</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>life_area_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Healthcare/Wellness</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_life_area</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1d4dbbdf1fb74021847df5430aee80c4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>healthcare_wellness</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>life_area_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Home Life/Housing</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_life_area</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>4cef3646b92a46c4a62ce96b98311415</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>home_life_housing</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>life_area_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Supports at Home</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_life_area</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>067464273eae4159ac5a84929206eee9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>supports_at_home</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>life_area_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Safety Considerations</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_life_area</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9de035ea9c8844d88cab2627f6a84660</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>safety</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>life_area_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Community Participation</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_life_area</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>573b9684c8e44896aa62db942d304946</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>community_participation</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>life_area_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Choice/Advocacy</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_life_area</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>c1c5b191f5a541dd9876efad49181f99</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>choice_advocacy</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>life_area_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Employment (age 16 and older)</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_life_area</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>68bb4ce3e1d744f3835da72f4dbe5a10</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>employment</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>life_area_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Relationships</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_life_area</name>
+            <sequence>8</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b60eba31677f4883b26e5e5497b494c7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>relationships</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>life_area_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Education and Training</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_life_area</name>
+            <sequence>9</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>642825891b9846829fa4ae1f7f7dfc30</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>education</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>life_area_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Transportation and Mobility</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_life_area</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>6ad60dfeff4e497eac31534ef2c6ac2d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>transportation</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>life_area_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Finances and Benefits</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_life_area</name>
+            <sequence>11</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1cf1dc4ba6cc4d90992c81cbac9dffb8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>finances</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>life_area_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Culture, Spirituality and Identity</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_life_area</name>
+            <sequence>12</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b76e23699d0c4ffbba27b7e64649f548</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:00</sys_updated_on>
+            <value>culture_spirituality</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

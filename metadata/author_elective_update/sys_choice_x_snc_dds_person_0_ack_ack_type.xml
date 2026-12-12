@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="ack_type" table="x_snc_dds_person_0_ack" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>ack_type</element>
+            <name>x_snc_dds_person_0_ack</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:25:51</sys_created_on>
+            <sys_id>c0e8d4368d89406491795df896c57fa2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>ack_type</sys_name>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_choice_x_snc_dds_person_0_ack_ack_type</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:25:51</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>ack_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Statement of services and supports</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ack</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:32:33</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>117ff34d232d4115afc3c0a051a11680</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:32:33</sys_updated_on>
+            <value>statement_of_services</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>ack_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Needs in the future</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ack</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:32:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>67d7cf46b0a2453d8f9d2617ba9556c4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:32:34</sys_updated_on>
+            <value>future_needs</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>ack_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Frequency of IPP meetings</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ack</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:32:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>6930f71e71454fb0b12b2a058cfcbca0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:32:34</sys_updated_on>
+            <value>meeting_frequency</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>ack_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Format to receive the IPP</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ack</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:32:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>7dc236fce55b44af8f00e2c3d7b2eb13</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:32:34</sys_updated_on>
+            <value>ipp_format</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>ack_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Self-direction information</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ack</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:32:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3e9f18b62f164ddd9ba8debac9dfc7ba</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:32:34</sys_updated_on>
+            <value>self_direction</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>ack_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Appeals process</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ack</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:32:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5c60d81efb834638bad246ad3f404366</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:32:34</sys_updated_on>
+            <value>appeals</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>ack_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>4731 complaint</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ack</name>
+            <sequence>7</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:32:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>64a1e19fc2ae474f814de64b39c22449</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:32:34</sys_updated_on>
+            <value>complaint_4731</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>ack_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Whistleblower policy</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ack</name>
+            <sequence>8</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:32:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5c03d076530545dd8311ec596f9833fd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:32:34</sys_updated_on>
+            <value>whistleblower</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>ack_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Employment First policy</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ack</name>
+            <sequence>9</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:32:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>959da3d4cac04911805f2be49460be28</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:32:34</sys_updated_on>
+            <value>employment_first</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>ack_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>National Voter Registration Act</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ack</name>
+            <sequence>10</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:32:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ae0b33b41c3649509204cce47216d593</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:32:34</sys_updated_on>
+            <value>voter_registration</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>ack_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Transportation access plan</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ack</name>
+            <sequence>11</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:32:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>75a8bd682cee43ce9dead8030f58cdf8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:32:34</sys_updated_on>
+            <value>transportation_plan</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>ack_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Caregiver succession plan</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ack</name>
+            <sequence>12</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:32:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>8fe88b0708064040b36de786c0dfb28a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:32:34</sys_updated_on>
+            <value>caregiver_succession</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

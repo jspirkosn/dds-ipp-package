@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="how_to_communicate_with_person" label="How others should communicate with them" language="en" table="x_snc_dds_person_0_ipp">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>how_to_communicate_with_person</element>
+            <help/>
+            <hint/>
+            <label>How others should communicate with them</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ipp</name>
+            <plural>How others should communicate with thems</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:25:08</sys_created_on>
+            <sys_id>e1b66b82c211472e9045454582b676d5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>How others should communicate with them</sys_name>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_dds_person_0_ipp_how_to_communicate_with_person_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:25:08</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

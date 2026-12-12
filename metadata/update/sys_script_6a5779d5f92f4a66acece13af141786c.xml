@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_snc_dds_person_0_set_exc</collection>
+        <condition/>
+        <description>Spec section 3 rule 6. Aborts unless all six justification elements plus assurance of no harm and informed consent (with date) are documented.</description>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Settings Exception Rule 6 - Full Justifi</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous) {
+    function isTrue(v) {
+        return v === '1' || v === 'true' || v === true;
+    }
+
+    var missing = [];
+
+    if (!current.getValue('positive_interventions')) {
+        missing.push('Positive interventions tried');
+    }
+    if (!current.getValue('less_intrusive_methods')) {
+        missing.push('Less intrusive methods tried');
+    }
+    if (!current.getValue('condition_description')) {
+        missing.push('Condition description proportionate to the assessed need');
+    }
+    if (!current.getValue('data_collection_plan')) {
+        missing.push('Data collection plan');
+    }
+    if (!current.getValue('review_date')) {
+        missing.push('Review date');
+    }
+    if (!current.getValue('time_limit')) {
+        missing.push('Time limit');
+    }
+    if (!isTrue(current.getValue('assurance_of_no_harm'))) {
+        missing.push('Assurance of no harm (must be checked)');
+    }
+    if (!isTrue(current.getValue('individual_consent'))) {
+        missing.push("Individual's informed consent (must be checked)");
+    }
+    if (!current.getValue('consent_date')) {
+        missing.push('Consent date');
+    }
+
+    if (missing.length > 0) {
+        gs.addErrorMessage(
+            'A settings exception cannot be saved until the full justification is documented. ' +
+            'Missing or unconfirmed: ' + missing.join('; ') + '.'
+        );
+        current.setAbortAction(true);
+    }
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 05:26:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6a5779d5f92f4a66acece13af141786c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Settings Exception Rule 6 - Full Justification Required</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_script_6a5779d5f92f4a66acece13af141786c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 05:26:06</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=6a5779d5f92f4a66acece13af141786c"/>
+</record_update>

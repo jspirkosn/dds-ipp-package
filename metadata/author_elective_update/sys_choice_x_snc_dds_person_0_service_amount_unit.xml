@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="amount_unit" table="x_snc_dds_person_0_service" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>amount_unit</element>
+            <name>x_snc_dds_person_0_service</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:26:05</sys_created_on>
+            <sys_id>af5db522e4114953a40d407efda702a9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>amount_unit</sys_name>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_choice_x_snc_dds_person_0_service_amount_unit</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:26:05</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>amount_unit</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Hours</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_service</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>25442a16012345fcb6734d5d20398d8f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:01</sys_updated_on>
+            <value>hours</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>amount_unit</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Days</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_service</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>edbd2147a4d9429a8a27915675cde6c9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:01</sys_updated_on>
+            <value>days</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>amount_unit</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Units</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_service</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>63ce5ba28cec4f8c92b6811ef5ea5ad2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:01</sys_updated_on>
+            <value>units</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

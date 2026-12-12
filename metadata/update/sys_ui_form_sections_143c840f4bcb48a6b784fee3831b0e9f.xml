@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="143c840f4bcb48a6b784fee3831b0e9f" sys_domain="global" table="x_snc_dds_person_0_ipp" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3cbf0571e0a3480696a69e818c3c4c15</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="DDS Self Service" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">143c840f4bcb48a6b784fee3831b0e9f</sys_ui_form>
+            <sys_ui_section caption="Your Plan" display_value="Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">855bedb487624536a8f3b7e05186ac73</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:06</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f525cf7ab21c4ff19343bcd838ad50f3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="DDS Self Service" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">143c840f4bcb48a6b784fee3831b0e9f</sys_ui_form>
+            <sys_ui_section caption="About You and Your Plan" display_value="About You and Your Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">9ae0cdc62e804e6d94b9ad11bed0b7d1</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:06</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9b97c7094da641a38b36cc47f144e432</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="DDS Self Service" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">143c840f4bcb48a6b784fee3831b0e9f</sys_ui_form>
+            <sys_ui_section caption="Agreement and Transportation" display_value="Agreement and Transportation" name="x_snc_dds_person_0_ipp" sys_domain="global" view="15af2355f17b46a6893c759a6de6dd73">63167a6ed93e43639b26a654f1fb4413</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:06</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_snc_dds_person_0_ipp</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:26:12</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>143c840f4bcb48a6b784fee3831b0e9f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>15af2355f17b46a6893c759a6de6dd73</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_ui_form_sections_143c840f4bcb48a6b784fee3831b0e9f</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:26:12</sys_updated_on>
+            <sys_user/>
+            <view display_value="DDS Self Service" name="dds_self_service">15af2355f17b46a6893c759a6de6dd73</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

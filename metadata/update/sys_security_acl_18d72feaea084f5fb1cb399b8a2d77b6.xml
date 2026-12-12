@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>true</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Individual/family/authorized representative can read their own FINAL IPP.</description>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_snc_dds_person_0_ipp</name>
+        <operation display_value="read">read</operation>
+        <script><![CDATA[// Self-service read: only a FINAL IPP that belongs to the requesting user.
+// VERIFIED on this instance (sys_db_object + sys_dictionary):
+//   - customer_contact.super_class = sys_user, i.e. customer_contact EXTENDS
+//     sys_user, so a contact's sys_id IS its sys_user sys_id.
+//   - customer_contact has NO 'user' reference column on this instance.
+// 'contact' is inherited from sn_customerservice_case and is typed as a
+// reference to customer_contact, so comparing it straight to gs.getUserID()
+// only ever matched when the signed-in user happened to be a customer_contact
+// row. We now resolve the contact through the sys_user hierarchy and accept
+// EITHER identity (the contact sys_id itself, or a linked 'user' column if an
+// instance defines one), so the check works whether the individual is a
+// customer_contact row or a plain sys_user row.
+answer = false;
+try {
+    var finalStatuses = ['active', 'amended', 'archived'];
+    var userId = gs.getUserID();
+    var status = current ? current.getValue('ipp_status') : '';
+    var contactId = current ? current.getValue('contact') : '';
+    if (userId && status && contactId && finalStatuses.indexOf(status) > -1) {
+        if (contactId == userId) {
+            // Individual represented directly by the signed-in user record.
+            answer = true;
+        } else {
+            // Resolve the contact through sys_user: because customer_contact
+            // extends sys_user, one get() covers both classes.
+            var contactGr = new GlideRecord('sys_user');
+            if (contactGr.get(contactId)) {
+                var linkedUser = contactGr.isValidField('user') ? contactGr.getValue('user') : '';
+                if (contactGr.getUniqueValue() == userId || (linkedUser && linkedUser == userId)) {
+                    answer = true;
+                }
+            }
+        }
+    }
+} catch (e) {
+    gs.warn('[DDS IPP] ACL script error on x_snc_dds_person_0_ipp: ' + e);
+    answer = false;
+}]]></script>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 05:26:06</sys_created_on>
+        <sys_id>18d72feaea084f5fb1cb399b8a2d77b6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_dds_person_0_ipp</sys_name>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_security_acl_18d72feaea084f5fb1cb399b8a2d77b6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 05:26:06</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>

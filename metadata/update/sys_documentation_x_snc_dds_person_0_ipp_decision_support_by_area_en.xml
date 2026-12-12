@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="decision_support_by_area" label="Decision-making support by life area" language="en" table="x_snc_dds_person_0_ipp">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>decision_support_by_area</element>
+            <help/>
+            <hint/>
+            <label>Decision-making support by life area</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ipp</name>
+            <plural>Decision-making support by life areas</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:25:07</sys_created_on>
+            <sys_id>e165dc0651544da1bee881a97997049a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Decision-making support by life area</sys_name>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_dds_person_0_ipp_decision_support_by_area_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:25:07</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

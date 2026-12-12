@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description/>
+        <display_name>Log</display_name>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>12</order>
+        <step_config display_value="Log">58ab71985f30220012b44adb7f46661e</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 13:49:26</sys_created_on>
+        <sys_id>41c456d6b3c1427cbc98f022c19e7e4f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Log</sys_name>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_atf_step_41c456d6b3c1427cbc98f022c19e7e4f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 13:49:26</sys_updated_on>
+        <table/>
+        <test display_value="Self Service view is read-only for the individual but editable for the coordinator">74d32929a4fc48baaa074973a39c4c1c</test>
+        <timeout/>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="delete_multiple" query="document_key=41c456d6b3c1427cbc98f022c19e7e4f"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>41c456d6b3c1427cbc98f022c19e7e4f</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 03:32:24</sys_created_on>
+        <sys_id>7a6b13758a7445b58927eca058eff99c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 03:32:24</sys_updated_on>
+        <value>NEGATIVE CASE: acl_ipp_read_individual resolves current.contact through the sys_user hierarchy and accepts either the contact sys_id or the user it resolves to. This IPP has no contact set, so there is no ownership link and the individual must see nothing even though the plan is FINAL (active). The positive case needs contact populated, which the coordinator role cannot write (inherited sn_customerservice_case.contact field ACLs require CSM roles).</value>
+        <variable display_value="Log">523c79985f30220012b44adb7f46663a</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_atf_input_variable_58ab71985f30220012b44adb7f46661e^id=41c456d6b3c1427cbc98f022c19e7e4f"/>
+</record_update>

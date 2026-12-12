@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="emergency_important_info" label="Important things to know and do" language="en" table="x_snc_dds_person_0_ipp">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>emergency_important_info</element>
+            <help/>
+            <hint/>
+            <label>Important things to know and do</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_ipp</name>
+            <plural>Important things to know and dos</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:25:07</sys_created_on>
+            <sys_id>eb35baa0a1c84e4297b94df4ff504ba9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Important things to know and do</sys_name>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_dds_person_0_ipp_emergency_important_info_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:25:07</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

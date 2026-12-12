@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_related sys_domain="global" table="x_snc_dds_person_0_life_area" version="2" view="">
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <group_by_field/>
+            <list_id display_value="IPP Life Area - Default view" name="x_snc_dds_person_0_life_area" related_list="NULL" sys_domain="global" view="Default view">221ab4686fe84492bf4a9b40e4901e3c</list_id>
+            <order_by/>
+            <position>0</position>
+            <related_list>x_snc_dds_person_0_set_exc.life_area</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:08</sys_created_on>
+            <sys_id>04431258803640349e4b81a06a136aaf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:08</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <group_by_field/>
+            <list_id display_value="IPP Life Area - Default view" name="x_snc_dds_person_0_life_area" related_list="NULL" sys_domain="global" view="Default view">221ab4686fe84492bf4a9b40e4901e3c</list_id>
+            <order_by/>
+            <position>1</position>
+            <related_list>x_snc_dds_person_0_service.life_area</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:08</sys_created_on>
+            <sys_id>028a1e21172b4218903473f92cde970d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:08</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list action="INSERT_OR_UPDATE">
+            <calculated_name>IPP Life Area - Default view</calculated_name>
+            <filter/>
+            <name>x_snc_dds_person_0_life_area</name>
+            <order_by/>
+            <position/>
+            <related_list/>
+            <sys_class_name>sys_ui_related_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:08</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>221ab4686fe84492bf4a9b40e4901e3c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_dds_person_0_life_area</sys_name>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_ui_related_x_snc_dds_person_0_life_area_null</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:08</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_related_list>
+    </sys_ui_related>
+</record_update>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="80479a00a458411782f1b99c0b3c84a4" extends="sn_gsm_government_service_case" label="Individual Program Plan" name="x_snc_dds_person_0_ipp" type="collection">
+        <element label="Important things to know and do" max_length="4000" name="emergency_important_info" type="multi_two_lines"/>
+        <element label="How others should communicate with them" max_length="4000" name="how_to_communicate_with_person" type="multi_two_lines"/>
+        <element label="Transportation access plan details" max_length="4000" name="transportation_plan_details" type="multi_two_lines"/>
+        <element label="People who assist with decisions" max_length="4000" name="decision_assist_people" type="multi_two_lines"/>
+        <element label="Emergency preparedness plan" max_length="4000" name="emergency_prep_plan" type="multi_two_lines"/>
+        <element default="first_person" label="Template version" mandatory="true" max_length="40" name="template_version" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Third person" sequence="2" value="third_person"/>
+                <element inactive_on_update="false" label="First person" sequence="1" value="first_person"/>
+            </choice>
+        </element>
+        <element label="Follow-up meeting requested" max_length="0" name="followup_meeting_requested" type="boolean"/>
+        <element label="Next review date" max_length="40" name="next_review_date" type="glide_date"/>
+        <element label="Federal funding type" max_length="100" name="federal_funding_type" type="string"/>
+        <element label="Successes they want others to know" max_length="4000" name="successes_to_share" type="multi_two_lines"/>
+        <element label="Living arrangement" max_length="40" name="living_arrangement" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Licensed facility" sequence="4" value="licensed_facility"/>
+                <element inactive_on_update="false" label="Foster family/adult residential" sequence="5" value="foster_family"/>
+                <element inactive_on_update="false" label="Family home" sequence="1" value="family_home"/>
+                <element inactive_on_update="false" label="Other" sequence="6" value="other"/>
+                <element inactive_on_update="false" label="Independent living" sequence="2" value="independent_living"/>
+                <element inactive_on_update="false" label="Supported living" sequence="3" value="supported_living"/>
+            </choice>
+        </element>
+        <element label="Notice of Action requested" max_length="0" name="noa_requested" type="boolean"/>
+        <element label="Date of review" max_length="40" name="date_of_review" type="glide_date"/>
+        <element label="Life areas documenting the settings exception justification" max_length="1024" name="settings_exception_life_areas" reference="x_snc_dds_person_0_life_area" type="glide_list"/>
+        <element label="Things you should know" max_length="4000" name="things_you_should_know" type="multi_two_lines"/>
+        <element label="Short-term goals" max_length="4000" name="short_term_goals" type="multi_two_lines"/>
+        <element label="Transportation access plan needed" max_length="0" name="transportation_plan_flag" type="boolean"/>
+        <element label="What people like and admire" max_length="4000" name="like_and_admire" type="multi_two_lines"/>
+        <element label="Federal funding source" max_length="40" name="federal_funding_source" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Medicaid HCBS Waiver" sequence="2" value="medicaid_hcbs_waiver"/>
+                <element inactive_on_update="false" label="Title XIX (other)" sequence="4" value="title_xix_other"/>
+                <element inactive_on_update="false" label="Not applicable" sequence="6" value="not_applicable"/>
+                <element inactive_on_update="false" label="None" sequence="1" value="none"/>
+                <element inactive_on_update="false" label="ICF/DD" sequence="3" value="icf_dd"/>
+                <element inactive_on_update="false" label="Title XX" sequence="5" value="title_xx"/>
+            </choice>
+        </element>
+        <element label="Additional acknowledgement notes" max_length="4000" name="acknowledgement_notes" type="multi_two_lines"/>
+        <element label="Who else helped develop this plan" max_length="4000" name="who_else_helped" type="multi_two_lines"/>
+        <element label="Copy language" max_length="40" name="copy_language" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Mandarin" sequence="5" value="mandarin"/>
+                <element inactive_on_update="false" label="Spanish" sequence="2" value="spanish"/>
+                <element inactive_on_update="false" label="English" sequence="1" value="english"/>
+                <element inactive_on_update="false" label="Arabic" sequence="11" value="arabic"/>
+                <element inactive_on_update="false" label="American Sign Language" sequence="15" value="asl"/>
+                <element inactive_on_update="false" label="Korean" sequence="6" value="korean"/>
+                <element inactive_on_update="false" label="Armenian" sequence="8" value="armenian"/>
+                <element inactive_on_update="false" label="Farsi" sequence="9" value="farsi"/>
+                <element inactive_on_update="false" label="Japanese" sequence="13" value="japanese"/>
+                <element inactive_on_update="false" label="Tagalog" sequence="7" value="tagalog"/>
+                <element inactive_on_update="false" label="Vietnamese" sequence="3" value="vietnamese"/>
+                <element inactive_on_update="false" label="Russian" sequence="10" value="russian"/>
+                <element inactive_on_update="false" label="Hmong" sequence="12" value="hmong"/>
+                <element inactive_on_update="false" label="Other" sequence="16" value="other"/>
+                <element inactive_on_update="false" label="Cantonese" sequence="4" value="cantonese"/>
+                <element inactive_on_update="false" label="Punjabi" sequence="14" value="punjabi"/>
+            </choice>
+        </element>
+        <element label="Where the meeting happened" max_length="4000" name="meeting_location_desc" type="multi_two_lines"/>
+        <element label="What part the person chose to play" max_length="4000" name="person_role_in_plan" type="multi_two_lines"/>
+        <element label="Who to contact in an emergency" max_length="4000" name="emergency_contacts_info" type="multi_two_lines"/>
+        <element label="Disagreed or denied services" max_length="1024" name="disagreed_services" reference="x_snc_dds_person_0_service" type="glide_list"/>
+        <element label="Legacy status" max_length="40" name="legacy_status" type="string"/>
+        <element label="Meeting format" max_length="40" name="meeting_format" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Remote" sequence="1" value="remote"/>
+                <element inactive_on_update="false" label="In person" sequence="2" value="in_person"/>
+            </choice>
+        </element>
+        <element label="Agreement result" max_length="40" name="agreement_result" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Disagreement or denial on some services" sequence="2" value="some_disagreed"/>
+                <element inactive_on_update="false" label="Agreement on all services" sequence="1" value="all_agreed"/>
+            </choice>
+        </element>
+        <element label="Follow-up meeting date" max_length="40" name="followup_meeting_date" type="glide_date"/>
+        <element label="Amendment reason" max_length="1000" name="amendment_reason" type="string"/>
+        <element label="Date of birth" mandatory="true" max_length="40" name="date_of_birth" type="glide_date"/>
+        <element label="May migrate to new IPP format" max_length="0" name="migration_flag" type="boolean"/>
+        <element label="Legal name" max_length="100" name="legal_name" type="string"/>
+        <element label="How the person communicates" max_length="4000" name="how_person_communicates" type="multi_two_lines"/>
+        <element label="IPP type" mandatory="true" max_length="40" name="ipp_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Biennial" sequence="3" value="biennial"/>
+                <element inactive_on_update="false" label="Triennial" sequence="4" value="triennial"/>
+                <element inactive_on_update="false" label="Initial" sequence="1" value="initial"/>
+                <element inactive_on_update="false" label="Amendment" sequence="5" value="amendment"/>
+                <element inactive_on_update="false" label="Annual" sequence="2" value="annual"/>
+            </choice>
+        </element>
+        <element default="draft" label="Status" mandatory="true" max_length="40" name="ipp_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Under Review" sequence="6" value="under_review"/>
+                <element inactive_on_update="false" label="Archived" sequence="7" value="archived"/>
+                <element inactive_on_update="false" label="Meeting Complete" sequence="2" value="meeting_complete"/>
+                <element inactive_on_update="false" label="Amended" sequence="5" value="amended"/>
+                <element inactive_on_update="false" label="Active" sequence="4" value="active"/>
+                <element inactive_on_update="false" label="Pending Signatures" sequence="3" value="pending_signatures"/>
+                <element inactive_on_update="false" label="Draft" sequence="1" value="draft"/>
+            </choice>
+        </element>
+        <element label="Individual's preferred language" max_length="40" name="preferred_language" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="English" sequence="1" value="english"/>
+                <element inactive_on_update="false" label="Punjabi" sequence="14" value="punjabi"/>
+                <element inactive_on_update="false" label="Korean" sequence="6" value="korean"/>
+                <element inactive_on_update="false" label="Other" sequence="16" value="other"/>
+                <element inactive_on_update="false" label="Mandarin" sequence="5" value="mandarin"/>
+                <element inactive_on_update="false" label="Farsi" sequence="9" value="farsi"/>
+                <element inactive_on_update="false" label="Tagalog" sequence="7" value="tagalog"/>
+                <element inactive_on_update="false" label="Russian" sequence="10" value="russian"/>
+                <element inactive_on_update="false" label="Spanish" sequence="2" value="spanish"/>
+                <element inactive_on_update="false" label="Hmong" sequence="12" value="hmong"/>
+                <element inactive_on_update="false" label="Japanese" sequence="13" value="japanese"/>
+                <element inactive_on_update="false" label="American Sign Language" sequence="15" value="asl"/>
+                <element inactive_on_update="false" label="Arabic" sequence="11" value="arabic"/>
+                <element inactive_on_update="false" label="Vietnamese" sequence="3" value="vietnamese"/>
+                <element inactive_on_update="false" label="Cantonese" sequence="4" value="cantonese"/>
+                <element inactive_on_update="false" label="Armenian" sequence="8" value="armenian"/>
+            </choice>
+        </element>
+        <element label="Preferred name" max_length="100" name="preferred_name" type="string"/>
+        <element label="UCI number" mandatory="true" max_length="20" name="uci_number" type="string"/>
+        <element label="Long-term goals" max_length="4000" name="long_term_goals" type="multi_two_lines"/>
+        <element label="Settings exception applies" max_length="0" name="settings_exception_flag" type="boolean"/>
+        <element label="IPP meeting date" mandatory="true" max_length="40" name="ipp_meeting_date" type="glide_date"/>
+        <element label="Decision-making support by life area" max_length="4000" name="decision_support_by_area" type="multi_two_lines"/>
+    </element>
+</database>

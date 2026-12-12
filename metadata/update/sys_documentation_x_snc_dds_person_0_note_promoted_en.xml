@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="promoted" label="Promoted to the IPP" language="en" table="x_snc_dds_person_0_note">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>promoted</element>
+            <help/>
+            <hint/>
+            <label>Promoted to the IPP</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_note</name>
+            <plural>Promoted to the IPPs</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:25:11</sys_created_on>
+            <sys_id>49a50cff734c4eb1aa6ccb997f3bd591</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Promoted to the IPP</sys_name>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_dds_person_0_note_promoted_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:25:11</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

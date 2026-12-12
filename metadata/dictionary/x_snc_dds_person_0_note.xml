@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="e0edae8255874f1d89dd15e4c7ae3031" label="IPP Working Note" name="x_snc_dds_person_0_note" type="collection">
+        <element label="Individual asked us not to share this" max_length="0" name="do_not_share" type="boolean"/>
+        <element label="Note type" max_length="40" name="note_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Meeting" sequence="2" value="meeting"/>
+                <element inactive_on_update="false" label="Pre-meeting conversation" sequence="1" value="pre_meeting"/>
+            </choice>
+        </element>
+        <element default="javascript:gs.getUserID()" label="Author" max_length="32" name="author" reference="sys_user" type="reference"/>
+        <element label="Note" mandatory="true" max_length="8000" name="note_text" type="multi_two_lines"/>
+        <element label="Promoted to IPP field" max_length="100" name="promoted_to_field" read_only="true" read_only_option="instance_configured" type="string"/>
+        <element label="Note date" mandatory="true" max_length="40" name="note_date" type="glide_date"/>
+        <element label="Promoted on" max_length="40" name="promoted_on" read_only="true" read_only_option="instance_configured" type="glide_date_time"/>
+        <element label="Promoted to the IPP" max_length="0" name="promoted" read_only="true" read_only_option="instance_configured" type="boolean"/>
+        <element label="Prompt category" max_length="40" name="prompt_category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Agreement of services" sequence="10" value="agreement"/>
+                <element inactive_on_update="false" label="Introduction" sequence="1" value="introduction"/>
+                <element inactive_on_update="false" label="How this plan was developed" sequence="2" value="how_developed"/>
+                <element inactive_on_update="false" label="Other" sequence="11" value="other"/>
+                <element inactive_on_update="false" label="Life area" sequence="7" value="life_area"/>
+                <element inactive_on_update="false" label="Acknowledgements" sequence="9" value="acknowledgements"/>
+                <element inactive_on_update="false" label="Services and supports" sequence="8" value="services_supports"/>
+                <element inactive_on_update="false" label="Vision for the future" sequence="3" value="vision"/>
+                <element inactive_on_update="false" label="Decision-making" sequence="5" value="decision_making"/>
+                <element inactive_on_update="false" label="Emergency planning" sequence="6" value="emergency_planning"/>
+                <element inactive_on_update="false" label="Communication" sequence="4" value="communication"/>
+            </choice>
+        </element>
+        <element label="IPP" mandatory="true" max_length="32" name="ipp" reference="x_snc_dds_person_0_ipp" reference_cascade_rule="delete" type="reference"/>
+        <index name="index">
+            <element name="author"/>
+        </index>
+        <index name="index2">
+            <element name="ipp"/>
+        </index>
+    </element>
+</database>

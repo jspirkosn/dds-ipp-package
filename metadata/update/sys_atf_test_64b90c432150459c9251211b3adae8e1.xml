@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_test">
+    <sys_atf_test action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <copied_from/>
+        <description>Validates the after-insert/update business rules "IPP Rule 7 - Caregiver Succession Plan Prompt" and "IPP Rule 8 - Transportation Plan" are prompt-only. Inserting an IPP with living_arrangement=family_home, date_of_birth=1995-03-10 and ipp_meeting_date=2026-06-01 (age 31, so 22+) succeeds and a recordQuery proves a caregiver_succession acknowledgement was created for it; a later recordUpdate setting transportation_plan_flag=true also succeeds and a recordQuery proves a transportation_plan acknowledgement exists.</description>
+        <enable_parameterized_testing>false</enable_parameterized_testing>
+        <fail_on_server_error>true</fail_on_server_error>
+        <name>Rule 7 and 8 auto-create acknowledgements without blocking</name>
+        <parameters/>
+        <remember/>
+        <sn_atf_tg_generated>false</sn_atf_tg_generated>
+        <sys_class_name>sys_atf_test</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 13:49:34</sys_created_on>
+        <sys_id>64b90c432150459c9251211b3adae8e1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Rule 7 and 8 auto-create acknowledgements without blocking</sys_name>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_atf_test_64b90c432150459c9251211b3adae8e1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 13:49:34</sys_updated_on>
+        <test_origin>manual</test_origin>
+    </sys_atf_test>
+    <sys_variable_value action="delete_multiple" query="document_key=64b90c432150459c9251211b3adae8e1"/>
+</record_update>

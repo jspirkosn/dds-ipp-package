@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="individual_consent" label="Individual's informed consent" language="en" table="x_snc_dds_person_0_set_exc">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>individual_consent</element>
+            <help/>
+            <hint/>
+            <label>Individual's informed consent</label>
+            <language>en</language>
+            <name>x_snc_dds_person_0_set_exc</name>
+            <plural>Individual's informed consents</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:25:13</sys_created_on>
+            <sys_id>0ab66b58c4d14229855d8eeab8a68459</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Individual's informed consent</sys_name>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_dds_person_0_set_exc_individual_consent_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:25:13</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

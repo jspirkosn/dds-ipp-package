@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_test_suite_test">
+    <sys_atf_test_suite_test action="INSERT_OR_UPDATE">
+        <abort_on_failure>false</abort_on_failure>
+        <order>11</order>
+        <sys_class_name>sys_atf_test_suite_test</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 13:49:35</sys_created_on>
+        <sys_id>00d0832869c64c0eb2eb52b338c99d6f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>64b90c432150459c9251211b3adae8e1</sys_name>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_atf_test_suite_test_00d0832869c64c0eb2eb52b338c99d6f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 13:49:35</sys_updated_on>
+        <test display_value="Rule 7 and 8 auto-create acknowledgements without blocking">64b90c432150459c9251211b3adae8e1</test>
+        <test_suite display_value="IPP Slice 1 Regression">6b4191506c794de1a904b5913f96542c</test_suite>
+    </sys_atf_test_suite_test>
+</record_update>

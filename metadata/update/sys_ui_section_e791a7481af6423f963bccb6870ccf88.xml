@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="IPP Service or Support" section_id="e791a7481af6423f963bccb6870ccf88" sys_domain="global" table="x_snc_dds_person_0_service" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:12</sys_created_on>
+            <sys_id>45f66b03bc874f2c9cb6c69a0b8b22d7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Service or Support" display_value="IPP Service or Support" name="x_snc_dds_person_0_service" sys_domain="global" view="Default view">e791a7481af6423f963bccb6870ccf88</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:12</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ipp</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:12</sys_created_on>
+            <sys_id>9a76250a756f49818c9077e5531bd087</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Service or Support" display_value="IPP Service or Support" name="x_snc_dds_person_0_service" sys_domain="global" view="Default view">e791a7481af6423f963bccb6870ccf88</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>life_area</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:12</sys_created_on>
+            <sys_id>d1bfd9b123db4879b0e2b02e56c0597c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Service or Support" display_value="IPP Service or Support" name="x_snc_dds_person_0_service" sys_domain="global" view="Default view">e791a7481af6423f963bccb6870ccf88</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>provider</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:12</sys_created_on>
+            <sys_id>a7f40071f2d642d897578a698a621428</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Service or Support" display_value="IPP Service or Support" name="x_snc_dds_person_0_service" sys_domain="global" view="Default view">e791a7481af6423f963bccb6870ccf88</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>provider_other</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:12</sys_created_on>
+            <sys_id>769ca9c1529e49f3a6bd6ad088222d79</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Service or Support" display_value="IPP Service or Support" name="x_snc_dds_person_0_service" sys_domain="global" view="Default view">e791a7481af6423f963bccb6870ccf88</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>supported_by</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:12</sys_created_on>
+            <sys_id>22e51e01895d4878a07624c72521376d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Service or Support" display_value="IPP Service or Support" name="x_snc_dds_person_0_service" sys_domain="global" view="Default view">e791a7481af6423f963bccb6870ccf88</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>funding_source</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:12</sys_created_on>
+            <sys_id>b6d7476a82bd495481936a0b2f05222e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Service or Support" display_value="IPP Service or Support" name="x_snc_dds_person_0_service" sys_domain="global" view="Default view">e791a7481af6423f963bccb6870ccf88</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:12</sys_created_on>
+            <sys_id>0a31fdb0b8c14e4bb643c1e5ae003f7d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Service or Support" display_value="IPP Service or Support" name="x_snc_dds_person_0_service" sys_domain="global" view="Default view">e791a7481af6423f963bccb6870ccf88</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:12</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>start_date</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:12</sys_created_on>
+            <sys_id>63825658ebd849909efdcd7719ca345b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Service or Support" display_value="IPP Service or Support" name="x_snc_dds_person_0_service" sys_domain="global" view="Default view">e791a7481af6423f963bccb6870ccf88</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>end_date</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:12</sys_created_on>
+            <sys_id>4c952812ab354390b132a991d404d0c6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Service or Support" display_value="IPP Service or Support" name="x_snc_dds_person_0_service" sys_domain="global" view="Default view">e791a7481af6423f963bccb6870ccf88</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>amount</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:12</sys_created_on>
+            <sys_id>86fbde760c3d4e1bb27e63f825ccb9ee</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Service or Support" display_value="IPP Service or Support" name="x_snc_dds_person_0_service" sys_domain="global" view="Default view">e791a7481af6423f963bccb6870ccf88</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>amount_unit</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:12</sys_created_on>
+            <sys_id>b36448cffff5412b9d562ad04da3eca9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Service or Support" display_value="IPP Service or Support" name="x_snc_dds_person_0_service" sys_domain="global" view="Default view">e791a7481af6423f963bccb6870ccf88</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>frequency</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:12</sys_created_on>
+            <sys_id>f94c500132224a6da1abd72e920e24c9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Service or Support" display_value="IPP Service or Support" name="x_snc_dds_person_0_service" sys_domain="global" view="Default view">e791a7481af6423f963bccb6870ccf88</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>agreement_status</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:12</sys_created_on>
+            <sys_id>72a4a0bb61db415f8e2136919430d0e6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Service or Support" display_value="IPP Service or Support" name="x_snc_dds_person_0_service" sys_domain="global" view="Default view">e791a7481af6423f963bccb6870ccf88</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:12</sys_created_on>
+            <sys_id>394fa5ef4af64a97ae3ec3472c06a5d9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Service or Support" display_value="IPP Service or Support" name="x_snc_dds_person_0_service" sys_domain="global" view="Default view">e791a7481af6423f963bccb6870ccf88</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:12</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>IPP Service or Support</caption>
+            <header>false</header>
+            <name>x_snc_dds_person_0_service</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:26:19</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e791a7481af6423f963bccb6870ccf88</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_dds_person_0_service</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_ui_section_e791a7481af6423f963bccb6870ccf88</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:26:19</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

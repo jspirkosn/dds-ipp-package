@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category/>
+        <description>Create, review and finalize Individual Program Plans (IPPs), their life areas, services and supports, signatures and working notes.</description>
+        <device_type>browser</device_type>
+        <hint>California DDS Individual Program Plans</hint>
+        <name/>
+        <order>100</order>
+        <roles>x_snc_dds_person_0.ipp_service_coordinator,x_snc_dds_person_0.ipp_supervisor</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 05:25:50</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f4e5f2cac155426388b34e986744c757</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Individual Program Plans</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_app_application_f4e5f2cac155426388b34e986744c757</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 05:25:50</sys_updated_on>
+        <title>Individual Program Plans</title>
+        <view_name/>
+    </sys_app_application>
+</record_update>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="6fb1998f799c4beead9d6d840d17f77d" label="IPP Service or Support" name="x_snc_dds_person_0_service" type="collection">
+        <element label="Amount" max_length="15" name="amount" type="decimal"/>
+        <element label="Frequency" max_length="40" name="frequency" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Per year" sequence="3" value="per_year"/>
+                <element inactive_on_update="false" label="Per quarter" sequence="2" value="per_quarter"/>
+                <element inactive_on_update="false" label="Per month" sequence="1" value="per_month"/>
+            </choice>
+        </element>
+        <element label="Supported by" max_length="40" name="supported_by" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Generic" sequence="3" value="generic"/>
+                <element inactive_on_update="false" label="Unpaid" sequence="2" value="unpaid"/>
+                <element inactive_on_update="false" label="Paid" sequence="1" value="paid"/>
+            </choice>
+        </element>
+        <element label="Amount unit" max_length="40" name="amount_unit" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Hours" sequence="1" value="hours"/>
+                <element inactive_on_update="false" label="Units" sequence="3" value="units"/>
+                <element inactive_on_update="false" label="Days" sequence="2" value="days"/>
+            </choice>
+        </element>
+        <element label="Provider or generic resource (not a vendor record)" max_length="200" name="provider_other" type="string"/>
+        <element label="Start date" max_length="40" name="start_date" type="glide_date"/>
+        <element label="Desired outcome (life area)" max_length="32" name="life_area" reference="x_snc_dds_person_0_life_area" reference_cascade_rule="none" type="reference"/>
+        <element label="IPP" mandatory="true" max_length="32" name="ipp" reference="x_snc_dds_person_0_ipp" reference_cascade_rule="delete" type="reference"/>
+        <element label="Provider" max_length="32" name="provider" reference="core_company" type="reference"/>
+        <element label="End date (if time-limited)" max_length="40" name="end_date" type="glide_date"/>
+        <element default="agreed" label="Agreement status" max_length="40" name="agreement_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Not agreed" sequence="2" value="not_agreed"/>
+                <element inactive_on_update="false" label="Denied" sequence="3" value="denied"/>
+                <element inactive_on_update="false" label="Agreed" sequence="1" value="agreed"/>
+            </choice>
+        </element>
+        <element label="Funding source" max_length="40" name="funding_source" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Regional center" sequence="1" value="regional_center"/>
+                <element inactive_on_update="false" label="IHSS" sequence="3" value="ihss"/>
+                <element inactive_on_update="false" label="Department of Rehabilitation" sequence="2" value="dor"/>
+                <element inactive_on_update="false" label="Health insurance" sequence="4" value="health_insurance"/>
+                <element inactive_on_update="false" label="Other" sequence="5" value="other"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="ipp"/>
+        </index>
+        <index name="index2">
+            <element name="life_area"/>
+        </index>
+        <index name="index3">
+            <element name="provider"/>
+        </index>
+    </element>
+</database>

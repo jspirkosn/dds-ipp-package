@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="IPP Working Note" section_id="23919122b36a4fa9b8b427860d4fe0b2" sys_domain="global" table="x_snc_dds_person_0_note" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:10</sys_created_on>
+            <sys_id>e88ebcde599a4f848722eacd98e7deb1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Working Note" display_value="IPP Working Note" name="x_snc_dds_person_0_note" sys_domain="global" view="Default view">23919122b36a4fa9b8b427860d4fe0b2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:10</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ipp</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:10</sys_created_on>
+            <sys_id>a7f9f0b0f1944cc593a78a6509093fd9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Working Note" display_value="IPP Working Note" name="x_snc_dds_person_0_note" sys_domain="global" view="Default view">23919122b36a4fa9b8b427860d4fe0b2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>note_date</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:10</sys_created_on>
+            <sys_id>eb1388f60a8e44debe68b2c18019207f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Working Note" display_value="IPP Working Note" name="x_snc_dds_person_0_note" sys_domain="global" view="Default view">23919122b36a4fa9b8b427860d4fe0b2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>note_type</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:10</sys_created_on>
+            <sys_id>b283f20e101548568d0ea737e12b5983</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Working Note" display_value="IPP Working Note" name="x_snc_dds_person_0_note" sys_domain="global" view="Default view">23919122b36a4fa9b8b427860d4fe0b2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>prompt_category</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:10</sys_created_on>
+            <sys_id>44b43624751b4d048a14a3728fd8295d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Working Note" display_value="IPP Working Note" name="x_snc_dds_person_0_note" sys_domain="global" view="Default view">23919122b36a4fa9b8b427860d4fe0b2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:10</sys_created_on>
+            <sys_id>5d59ff02241b4f8691de3bdd2d1858b2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Working Note" display_value="IPP Working Note" name="x_snc_dds_person_0_note" sys_domain="global" view="Default view">23919122b36a4fa9b8b427860d4fe0b2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:10</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>author</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:10</sys_created_on>
+            <sys_id>7a12fdcbb4fc45dc8f4dc311a4f57f2c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Working Note" display_value="IPP Working Note" name="x_snc_dds_person_0_note" sys_domain="global" view="Default view">23919122b36a4fa9b8b427860d4fe0b2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>do_not_share</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:10</sys_created_on>
+            <sys_id>2b8c61891b8b4b73b526af61239279c3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Working Note" display_value="IPP Working Note" name="x_snc_dds_person_0_note" sys_domain="global" view="Default view">23919122b36a4fa9b8b427860d4fe0b2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>promoted</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:10</sys_created_on>
+            <sys_id>69982f35423a4041ae62f4b8e32a976c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Working Note" display_value="IPP Working Note" name="x_snc_dds_person_0_note" sys_domain="global" view="Default view">23919122b36a4fa9b8b427860d4fe0b2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>promoted_to_field</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:10</sys_created_on>
+            <sys_id>e5d9baa5238440c59733adaa678493e8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Working Note" display_value="IPP Working Note" name="x_snc_dds_person_0_note" sys_domain="global" view="Default view">23919122b36a4fa9b8b427860d4fe0b2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>promoted_on</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:10</sys_created_on>
+            <sys_id>72c83f8b9a6745e193186fe36a168f33</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Working Note" display_value="IPP Working Note" name="x_snc_dds_person_0_note" sys_domain="global" view="Default view">23919122b36a4fa9b8b427860d4fe0b2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:10</sys_created_on>
+            <sys_id>083a3a0fff0d438c9c71e6eb1199175e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Working Note" display_value="IPP Working Note" name="x_snc_dds_person_0_note" sys_domain="global" view="Default view">23919122b36a4fa9b8b427860d4fe0b2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:10</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>note_text</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:10</sys_created_on>
+            <sys_id>917506a4c61b4919975910654110412c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Working Note" display_value="IPP Working Note" name="x_snc_dds_person_0_note" sys_domain="global" view="Default view">23919122b36a4fa9b8b427860d4fe0b2</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:10</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>IPP Working Note</caption>
+            <header>false</header>
+            <name>x_snc_dds_person_0_note</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:26:16</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>23919122b36a4fa9b8b427860d4fe0b2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_dds_person_0_note</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_ui_section_23919122b36a4fa9b8b427860d4fe0b2</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:26:16</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="e802e2293d8f48b38cd60368d6e22d78" label="IPP Acknowledgement" name="x_snc_dds_person_0_ack" type="collection">
+        <element label="Date acknowledged" max_length="40" name="date_acknowledged" type="glide_date"/>
+        <element label="Notes" max_length="4000" name="notes" type="multi_two_lines"/>
+        <element display="true" label="Acknowledgement" mandatory="true" max_length="40" name="ack_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Statement of services and supports" sequence="1" value="statement_of_services"/>
+                <element inactive_on_update="false" label="Self-direction information" sequence="5" value="self_direction"/>
+                <element inactive_on_update="false" label="Whistleblower policy" sequence="8" value="whistleblower"/>
+                <element inactive_on_update="false" label="Appeals process" sequence="6" value="appeals"/>
+                <element inactive_on_update="false" label="4731 complaint" sequence="7" value="complaint_4731"/>
+                <element inactive_on_update="false" label="Needs in the future" sequence="2" value="future_needs"/>
+                <element inactive_on_update="false" label="Frequency of IPP meetings" sequence="3" value="meeting_frequency"/>
+                <element inactive_on_update="false" label="Transportation access plan" sequence="11" value="transportation_plan"/>
+                <element inactive_on_update="false" label="Format to receive the IPP" sequence="4" value="ipp_format"/>
+                <element inactive_on_update="false" label="Caregiver succession plan" sequence="12" value="caregiver_succession"/>
+                <element inactive_on_update="false" label="Employment First policy" sequence="9" value="employment_first"/>
+                <element inactive_on_update="false" label="National Voter Registration Act" sequence="10" value="voter_registration"/>
+            </choice>
+        </element>
+        <element label="IPP" mandatory="true" max_length="32" name="ipp" reference="x_snc_dds_person_0_ipp" reference_cascade_rule="delete" type="reference"/>
+        <element label="Acknowledged" max_length="0" name="checked" type="boolean"/>
+        <index name="index">
+            <element name="ipp"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_test">
+    <sys_atf_test action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <copied_from/>
+        <description>Validates the IPP Lifecycle Transition Guard allows the full documented path draft -&gt; meeting_complete -&gt; pending_signatures -&gt; active. Creates an IPP with one life area and two signed required signatures (individual + rc_coordinator) as a service coordinator, performs each transition with recordUpdate asserting success, then validates ipp_status=active.</description>
+        <enable_parameterized_testing>false</enable_parameterized_testing>
+        <fail_on_server_error>true</fail_on_server_error>
+        <name>IPP lifecycle happy path to Active</name>
+        <parameters/>
+        <remember/>
+        <sn_atf_tg_generated>false</sn_atf_tg_generated>
+        <sys_class_name>sys_atf_test</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 13:49:35</sys_created_on>
+        <sys_id>e8558adfd50246cdb8076894b1e1abb0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>IPP lifecycle happy path to Active</sys_name>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_atf_test_e8558adfd50246cdb8076894b1e1abb0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 13:49:35</sys_updated_on>
+        <test_origin>manual</test_origin>
+    </sys_atf_test>
+    <sys_variable_value action="delete_multiple" query="document_key=e8558adfd50246cdb8076894b1e1abb0"/>
+</record_update>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="e9756165ecad4ce69e83118458693ea8" label="IPP Life Area" name="x_snc_dds_person_0_life_area" type="collection">
+        <element label="What is important to the person" max_length="4000" name="important_to_person" type="multi_two_lines"/>
+        <element label="Desired outcome" max_length="4000" name="desired_outcome" type="multi_two_lines"/>
+        <element display="true" label="Life area type" mandatory="true" max_length="40" name="life_area_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Supports at Home" sequence="3" value="supports_at_home"/>
+                <element inactive_on_update="false" label="Finances and Benefits" sequence="11" value="finances"/>
+                <element inactive_on_update="false" label="Healthcare/Wellness" sequence="1" value="healthcare_wellness"/>
+                <element inactive_on_update="false" label="Home Life/Housing" sequence="2" value="home_life_housing"/>
+                <element inactive_on_update="false" label="Community Participation" sequence="5" value="community_participation"/>
+                <element inactive_on_update="false" label="Education and Training" sequence="9" value="education"/>
+                <element inactive_on_update="false" label="Employment (age 16 and older)" sequence="7" value="employment"/>
+                <element inactive_on_update="false" label="Transportation and Mobility" sequence="10" value="transportation"/>
+                <element inactive_on_update="false" label="Safety Considerations" sequence="4" value="safety"/>
+                <element inactive_on_update="false" label="Relationships" sequence="8" value="relationships"/>
+                <element inactive_on_update="false" label="Culture, Spirituality and Identity" sequence="12" value="culture_spirituality"/>
+                <element inactive_on_update="false" label="Choice/Advocacy" sequence="6" value="choice_advocacy"/>
+            </choice>
+        </element>
+        <element label="SMART-IE review warnings" max_length="4000" name="smart_ie_warnings" read_only="true" read_only_option="instance_configured" type="multi_two_lines"/>
+        <element label="What needs to be done" max_length="4000" name="what_needs_to_be_done" type="multi_two_lines"/>
+        <element label="What is currently happening (includes progress on prior outcomes, natural suppor" max_length="4000" name="current_situation" type="multi_two_lines"/>
+        <element label="IPP" mandatory="true" max_length="32" name="ipp" reference="x_snc_dds_person_0_ipp" reference_cascade_rule="delete" type="reference"/>
+        <element label="What is important for the person (includes risk factors and mitigation)" max_length="4000" name="important_for_person" type="multi_two_lines"/>
+        <element label="Shown by default" max_length="0" name="default_shown" type="boolean"/>
+        <index name="index">
+            <element name="ipp"/>
+        </index>
+    </element>
+</database>

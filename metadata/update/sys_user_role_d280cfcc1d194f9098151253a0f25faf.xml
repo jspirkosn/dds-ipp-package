@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>IPP Supervisor</description>
+        <elevated_privilege>false</elevated_privilege>
+        <encryption_context/>
+        <federated_id>r+vci/lq+CVe9MoCzMt9nZgDaY7srp39hLQFh0hE4hc=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_snc_dds_person_0.ipp_supervisor</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>ipp_supervisor</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 05:26:19</sys_created_on>
+        <sys_id>d280cfcc1d194f9098151253a0f25faf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_dds_person_0.ipp_supervisor</sys_name>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_user_role_d280cfcc1d194f9098151253a0f25faf</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 05:26:19</sys_updated_on>
+    </sys_user_role>
+</record_update>

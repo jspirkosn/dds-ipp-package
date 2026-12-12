@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="IPP Settings Exception" section_id="1fb1091ce0e649aea5cdc793843ae35c" sys_domain="global" table="x_snc_dds_person_0_set_exc" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>5f4ef36ff6ce4b7b9bcd9dd875af77aa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Settings Exception" display_value="IPP Settings Exception" name="x_snc_dds_person_0_set_exc" sys_domain="global" view="Default view">1fb1091ce0e649aea5cdc793843ae35c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>life_area</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>32ccfe478e20455ebe4c0f14b030bf68</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Settings Exception" display_value="IPP Settings Exception" name="x_snc_dds_person_0_set_exc" sys_domain="global" view="Default view">1fb1091ce0e649aea5cdc793843ae35c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>review_date</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>f7cfd2114c2b42778aa3dec7e581b42b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Settings Exception" display_value="IPP Settings Exception" name="x_snc_dds_person_0_set_exc" sys_domain="global" view="Default view">1fb1091ce0e649aea5cdc793843ae35c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>time_limit</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>aabba292bf134178a7388a73baaac70e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Settings Exception" display_value="IPP Settings Exception" name="x_snc_dds_person_0_set_exc" sys_domain="global" view="Default view">1fb1091ce0e649aea5cdc793843ae35c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>76db50af25b9441a8d914c394c1e9ba2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Settings Exception" display_value="IPP Settings Exception" name="x_snc_dds_person_0_set_exc" sys_domain="global" view="Default view">1fb1091ce0e649aea5cdc793843ae35c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assurance_of_no_harm</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>9ffbacf4e8dd412eb57497375d1bbf0c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Settings Exception" display_value="IPP Settings Exception" name="x_snc_dds_person_0_set_exc" sys_domain="global" view="Default view">1fb1091ce0e649aea5cdc793843ae35c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>individual_consent</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>e5e3086b83ee4400a91b95831cea7c58</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Settings Exception" display_value="IPP Settings Exception" name="x_snc_dds_person_0_set_exc" sys_domain="global" view="Default view">1fb1091ce0e649aea5cdc793843ae35c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>consent_date</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>1843f9f3736e4db38d6ea61789f9a834</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Settings Exception" display_value="IPP Settings Exception" name="x_snc_dds_person_0_set_exc" sys_domain="global" view="Default view">1fb1091ce0e649aea5cdc793843ae35c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>2c2a31aefb8a4d88b1d30a6a66aa02a6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Settings Exception" display_value="IPP Settings Exception" name="x_snc_dds_person_0_set_exc" sys_domain="global" view="Default view">1fb1091ce0e649aea5cdc793843ae35c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>positive_interventions</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>ad50efab023f4b52b4c48afb54b78b5e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Settings Exception" display_value="IPP Settings Exception" name="x_snc_dds_person_0_set_exc" sys_domain="global" view="Default view">1fb1091ce0e649aea5cdc793843ae35c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>less_intrusive_methods</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>441f5bc2a747436db0a0e456b0e9078d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Settings Exception" display_value="IPP Settings Exception" name="x_snc_dds_person_0_set_exc" sys_domain="global" view="Default view">1fb1091ce0e649aea5cdc793843ae35c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>condition_description</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>30e0b978e15246639634b462547a10e0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Settings Exception" display_value="IPP Settings Exception" name="x_snc_dds_person_0_set_exc" sys_domain="global" view="Default view">1fb1091ce0e649aea5cdc793843ae35c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>data_collection_plan</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>8a70f158afa644e182b4e018b94cc913</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="IPP Settings Exception" display_value="IPP Settings Exception" name="x_snc_dds_person_0_set_exc" sys_domain="global" view="Default view">1fb1091ce0e649aea5cdc793843ae35c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>IPP Settings Exception</caption>
+            <header>false</header>
+            <name>x_snc_dds_person_0_set_exc</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:26:16</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1fb1091ce0e649aea5cdc793843ae35c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_dds_person_0_set_exc</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_ui_section_1fb1091ce0e649aea5cdc793843ae35c</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:26:16</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

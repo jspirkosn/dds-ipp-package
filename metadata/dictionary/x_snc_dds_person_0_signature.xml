@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="05d114604078433d8beb611d782d3d07" label="IPP Participant Signature" name="x_snc_dds_person_0_signature" type="collection">
+        <element label="Signature method" max_length="40" name="signature_method" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Wet signature" sequence="1" value="wet_signature"/>
+                <element inactive_on_update="false" label="Verbal attestation" sequence="2" value="verbal_attestation"/>
+                <element inactive_on_update="false" label="Electronic signature pad" sequence="3" value="electronic_pad"/>
+                <element inactive_on_update="false" label="Other" sequence="4" value="other"/>
+            </choice>
+        </element>
+        <element label="Signature type" mandatory="true" max_length="40" name="signature_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Other provider" sequence="5" value="other_provider"/>
+                <element inactive_on_update="false" label="Parent or legal representative (minor)" sequence="3" value="parent_legal_rep"/>
+                <element inactive_on_update="false" label="Individual" sequence="1" value="individual"/>
+                <element inactive_on_update="false" label="Conservator" sequence="2" value="conservator"/>
+                <element inactive_on_update="false" label="Regional center service coordinator or authorized representative" sequence="4" value="rc_coordinator"/>
+            </choice>
+        </element>
+        <element label="IPP" mandatory="true" max_length="32" name="ipp" reference="x_snc_dds_person_0_ipp" reference_cascade_rule="delete" type="reference"/>
+        <element label="Signature payload (reserved for signature pad)" max_length="4000" name="signature_data" type="multi_two_lines"/>
+        <element label="Role" max_length="100" name="participant_role" type="string"/>
+        <element default="true" label="Required signature" max_length="0" name="required" type="boolean"/>
+        <element label="User" max_length="32" name="participant_user" reference="sys_user" type="reference"/>
+        <element display="true" label="Name" mandatory="true" max_length="100" name="participant_name" type="string"/>
+        <element label="Date signed" max_length="40" name="date_signed" type="glide_date"/>
+        <element label="Relationship" max_length="100" name="relationship" type="string"/>
+        <index name="index">
+            <element name="ipp"/>
+        </index>
+        <index name="index2">
+            <element name="participant_user"/>
+        </index>
+    </element>
+</database>

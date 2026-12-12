@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="INSERT_OR_UPDATE">
+        <action_name>promote_note_to_ipp</action_name>
+        <active>true</active>
+        <client>false</client>
+        <client_script_v2/>
+        <comments>Acceptance criterion: promote a working note into the IPP. Appends (never overwrites), stamps the note as promoted, and keeps the note record so the link back is preserved.</comments>
+        <condition>current.getValue('promoted') != '1' &amp;&amp; current.getValue('ipp') != ''</condition>
+        <form_action>true</form_action>
+        <form_button>true</form_button>
+        <form_button_icon/>
+        <form_button_v2>false</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>false</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style>primary</form_style>
+        <format_for_configurable_workspace>false</format_for_configurable_workspace>
+        <hint>Append this working note to the matching section of the IPP</hint>
+        <isolate_script>false</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_button_icon/>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>Promote to IPP</name>
+        <onclick/>
+        <order>100</order>
+        <script><![CDATA[(function promoteWorkingNote() {
+    function isTrue(v) {
+        return v === '1' || v === 'true' || v === true;
+    }
+
+    // prompt_category -> IPP header field
+    var fieldByCategory = {
+        introduction: 'things_you_should_know',
+        how_developed: 'person_role_in_plan',
+        vision: 'short_term_goals',
+        communication: 'how_person_communicates',
+        decision_making: 'decision_support_by_area',
+        emergency_planning: 'emergency_prep_plan',
+        services_supports: 'acknowledgement_notes',
+        acknowledgements: 'acknowledgement_notes',
+        agreement: 'acknowledgement_notes'
+    };
+
+    var fieldLabels = {
+        things_you_should_know: 'Things you should know',
+        person_role_in_plan: 'What part the person chose to play',
+        short_term_goals: 'Short-term goals',
+        how_person_communicates: 'How the person communicates',
+        decision_support_by_area: 'Decision-making support by life area',
+        emergency_prep_plan: 'Emergency preparedness plan',
+        acknowledgement_notes: 'Additional acknowledgement notes'
+    };
+
+    // ---- The individual asked us not to share this note ----
+    if (isTrue(current.getValue('do_not_share'))) {
+        gs.addErrorMessage(
+            'This working note cannot be promoted: it is marked "Individual asked us not to share this". ' +
+            'Please respect that request. If the individual has changed their mind, clear the flag first.'
+        );
+        action.setRedirectURL(current);
+        return;
+    }
+
+    var noteText = current.getValue('note_text');
+    if (!noteText) {
+        gs.addErrorMessage('There is no note text to promote.');
+        action.setRedirectURL(current);
+        return;
+    }
+
+    var category = current.getValue('prompt_category');
+    var targetField = fieldByCategory[category];
+
+    // ---- life_area / other: no IPP header field to promote into ----
+    if (!targetField) {
+        if (category === 'life_area') {
+            gs.addInfoMessage(
+                'Life area notes do not have a matching section in the IPP header. Please copy this ' +
+                'note into the relevant life area (desired outcome, what is currently happening, or ' +
+                'what needs to be done). The note has been left unpromoted.'
+            );
+        } else {
+            gs.addInfoMessage(
+                'There is no IPP section that matches this prompt category, so there is nothing to ' +
+                'promote into automatically. Please copy the content into the relevant life area or ' +
+                'IPP section by hand. The note has been left unpromoted.'
+            );
+        }
+        action.setRedirectURL(current);
+        return;
+    }
+
+    // ---- Resolve the parent IPP ----
+    var ippId = current.getValue('ipp');
+    if (!ippId) {
+        gs.addErrorMessage('This working note is not linked to an IPP, so it cannot be promoted.');
+        action.setRedirectURL(current);
+        return;
+    }
+
+    var ipp = new GlideRecord('x_snc_dds_person_0_ipp');
+    if (!ipp.isValid() || !ipp.get(ippId)) {
+        gs.addErrorMessage('The IPP linked to this working note could not be opened, so nothing was promoted.');
+        action.setRedirectURL(current);
+        return;
+    }
+
+    // ---- Timestamp + author prefix ----
+    var authorName = '';
+    var authorId = current.getValue('author');
+    if (authorId) {
+        var author = new GlideRecord('sys_user');
+        if (author.isValid() && author.get(authorId)) {
+            authorName = author.getValue('name') || author.getValue('user_name') || '';
+        }
+    }
+    if (!authorName) {
+        authorName = gs.getUserDisplayName() || gs.getUserName();
+    }
+
+    var noteDate = current.getValue('note_date');
+    var prefix = '[Promoted ' + gs.nowDateTime() + ' - working note' +
+        (noteDate ? ' dated ' + noteDate : '') + ' by ' + authorName + ']';
+
+    // ---- APPEND, never overwrite ----
+    var existing = ipp.getValue(targetField) || '';
+    var appended = existing
+        ? existing + '\n\n' + prefix + '\n' + noteText
+        : prefix + '\n' + noteText;
+
+    ipp.setValue(targetField, appended);
+    if (!ipp.update()) {
+        gs.addErrorMessage('The IPP could not be updated, so this working note has not been promoted.');
+        action.setRedirectURL(current);
+        return;
+    }
+
+    // ---- Stamp the note, but keep it so the link back is preserved ----
+    current.setValue('promoted', true);
+    current.setValue('promoted_to_field', targetField);
+    current.setValue('promoted_on', new GlideDateTime().getValue());
+    current.update();
+
+    var label = fieldLabels[targetField] ? fieldLabels[targetField] : targetField;
+    gs.addInfoMessage(
+        'Working note appended to the IPP section "' + label + '". The existing text was kept, and ' +
+        'this note record has been retained so the link back to the source note is preserved.'
+    );
+    action.setRedirectURL(current);
+})();]]></script>
+        <show_form_icon_only>false</show_form_icon_only>
+        <show_insert>false</show_insert>
+        <show_list_icon_only>false</show_list_icon_only>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 05:26:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8bb092e5a46f4be798045fdaa3d9c0bc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Promote to IPP</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_ui_action_8bb092e5a46f4be798045fdaa3d9c0bc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 05:26:12</sys_updated_on>
+        <table>x_snc_dds_person_0_note</table>
+        <ui11_compatible>false</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+</record_update>

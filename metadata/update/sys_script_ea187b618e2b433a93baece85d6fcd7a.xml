@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_snc_dds_person_0_ipp</collection>
+        <condition/>
+        <description>Spec section 5. Blocks IPP status transitions that are not in the allowed transition map. Legacy records (legacy_status set and migration_flag false) are exempt.</description>
+        <execute_function>false</execute_function>
+        <filter_condition table="x_snc_dds_person_0_ipp">ipp_statusVALCHANGES<item endquery="false" field="ipp_status" goto="false" newquery="false" operator="VALCHANGES" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>IPP Lifecycle Transition Guard</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous) {
+    function isTrue(v) {
+        return v === '1' || v === 'true' || v === true;
+    }
+
+    // ---- Legacy exemption -------------------------------------------------
+    // Legacy IPPs keep their current status: skip the guard when a legacy
+    // status is recorded and the record has not been flagged for migration.
+    var legacyStatus = current.getValue('legacy_status');
+    if (legacyStatus && !isTrue(current.getValue('migration_flag'))) {
+        return;
+    }
+
+    var fromStatus = (previous && previous.getValue) ? previous.getValue('ipp_status') : '';
+    var toStatus = current.getValue('ipp_status');
+
+    // Nothing meaningful to validate.
+    if (!toStatus || !fromStatus || fromStatus === toStatus) {
+        return;
+    }
+
+    // ---- Allowed transitions (spec section 5) -----------------------------
+    var allowed = {
+        draft: ['meeting_complete', 'archived'],
+        meeting_complete: ['pending_signatures', 'draft', 'under_review', 'archived'],
+        pending_signatures: ['active', 'meeting_complete', 'under_review'],
+        active: ['amended', 'under_review', 'archived'],
+        amended: ['active', 'under_review', 'archived'],
+        under_review: ['active', 'amended', 'archived'],
+        archived: []
+    };
+
+    var labels = {
+        draft: 'Draft',
+        meeting_complete: 'Meeting Complete',
+        pending_signatures: 'Pending Signatures',
+        active: 'Active',
+        amended: 'Amended',
+        under_review: 'Under Review',
+        archived: 'Archived'
+    };
+
+    function label(value) {
+        return (labels[value] ? labels[value] : value) + ' (' + value + ')';
+    }
+
+    var targets = allowed[fromStatus];
+    var permitted = false;
+    if (targets) {
+        for (var i = 0; i < targets.length; i++) {
+            if (targets[i] === toStatus) {
+                permitted = true;
+                break;
+            }
+        }
+    }
+
+    if (permitted) {
+        return;
+    }
+
+    var message = 'This IPP cannot move from ' + label(fromStatus) + ' to ' + label(toStatus) + '. ';
+    if (fromStatus === 'archived') {
+        message += 'Archived is a terminal status: an archived IPP cannot be moved to another status.';
+    } else if (!targets) {
+        message += 'The current status is not a recognised IPP status, so no transition out of it is allowed.';
+    } else if (targets.length === 0) {
+        message += 'No transitions out of this status are allowed.';
+    } else {
+        var allowedLabels = [];
+        for (var j = 0; j < targets.length; j++) {
+            allowedLabels.push(label(targets[j]));
+        }
+        message += 'Allowed next statuses are: ' + allowedLabels.join(', ') + '.';
+    }
+
+    gs.addErrorMessage(message);
+    current.setAbortAction(true);
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 05:26:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ea187b618e2b433a93baece85d6fcd7a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>IPP Lifecycle Transition Guard</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_script_ea187b618e2b433a93baece85d6fcd7a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 05:26:06</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=ea187b618e2b433a93baece85d6fcd7a"/>
+</record_update>

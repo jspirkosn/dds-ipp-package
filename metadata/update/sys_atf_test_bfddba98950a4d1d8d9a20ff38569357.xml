@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_test">
+    <sys_atf_test action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <copied_from/>
+        <description>Validates rule 10 (no logic may block on working notes) and the note ACLs. Part A: as a coordinator, an IPP with a life area, a working note and a signed required signature is driven draft -&gt; meeting_complete -&gt; pending_signatures -&gt; active with every recordUpdate asserted successful, proving the working note blocks nothing. Part B: a second test user holding only ipp_individual queries x_snc_dds_person_0_note for that note sys_id with security enforced and the step asserts no_records_match_query, proving self service cannot read working notes.</description>
+        <enable_parameterized_testing>false</enable_parameterized_testing>
+        <fail_on_server_error>true</fail_on_server_error>
+        <name>Working notes never block and are hidden from the individual</name>
+        <parameters/>
+        <remember/>
+        <sn_atf_tg_generated>false</sn_atf_tg_generated>
+        <sys_class_name>sys_atf_test</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 13:49:34</sys_created_on>
+        <sys_id>bfddba98950a4d1d8d9a20ff38569357</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Working notes never block and are hidden from the individual</sys_name>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_atf_test_bfddba98950a4d1d8d9a20ff38569357</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 13:49:34</sys_updated_on>
+        <test_origin>manual</test_origin>
+    </sys_atf_test>
+    <sys_variable_value action="delete_multiple" query="document_key=bfddba98950a4d1d8d9a20ff38569357"/>
+</record_update>

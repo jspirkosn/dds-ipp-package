@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_snc_dds_person_0_ipp</collection>
+        <condition/>
+        <description>Spec section 5. Derives next_review_date from ipp_meeting_date (+1/+2/+3 years by IPP type) when it is empty. Never blocks.</description>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>IPP Derive Next Review Date</name>
+        <order>90</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous) {
+    var meetingDate = current.getValue('ipp_meeting_date');
+    var nextReview = current.getValue('next_review_date');
+
+    // Only derive when we have a meeting date and nothing has been entered.
+    if (!meetingDate || nextReview) {
+        return;
+    }
+
+    // Interval in years, keyed by ipp_type.
+    var intervals = {
+        initial: 1,
+        annual: 1,
+        amendment: 1,
+        biennial: 2,
+        triennial: 3
+    };
+
+    var ippType = current.getValue('ipp_type');
+    var years = intervals[ippType];
+    if (!years) {
+        // Unknown or empty IPP type: nothing safe to derive.
+        return;
+    }
+
+    try {
+        var meeting = new GlideDateTime();
+        meeting.setValue(meetingDate + ' 00:00:00');
+
+        var review = new GlideDateTime(meeting);
+        review.addYearsUTC(years);
+
+        // Read the result back via getValue(), NOT via a date accessor.
+        //
+        // getValue() returns the instant in the INTERNAL format
+        // 'yyyy-MM-dd HH:mm:ss' in UTC, so taking the date portion keeps the
+        // read in exactly the same timezone domain as the addYearsUTC()
+        // arithmetic above. That makes the result independent of both the
+        // session timezone and the instance timezone.
+        //
+        // Do NOT use either of the obvious-looking alternatives:
+        //   - getDate()      returns the date in the SYSTEM timezone. That is
+        //                    only UTC when glide.sys.default.tz says so; this
+        //                    instance leaves that property EMPTY, so the value
+        //                    is not guaranteed and midnight UTC can land on the
+        //                    previous calendar day.
+        //   - getLocalDate() returns the date in the USER/session timezone,
+        //                    which is worse - the derived review date would
+        //                    differ depending on who saved the record.
+        //   - getDateUTC()   DOES NOT EXIST. GlideDateTime has a family of
+        //                    *UTC() methods (addYearsUTC, getYearUTC,
+        //                    getMonthUTC, getDayOfMonthUTC ...) which makes
+        //                    getDateUTC() look plausible, but it is not a
+        //                    member. Calling it throws, the catch below
+        //                    swallows the error, and next_review_date is
+        //                    silently left EMPTY while the save still succeeds.
+        //                    This exact mistake was made and caught by T10.
+        var derivedDateTime = review.getValue();
+        var derived = derivedDateTime ? derivedDateTime.split(' ')[0] : '';
+        if (derived) {
+            current.setValue('next_review_date', derived);
+        }
+    } catch (e) {
+        // Never block a save because a date could not be derived - a bad date
+        // must not stop a coordinator from recording an IPP.
+        //
+        // Logged at ERROR, not WARN: anything reaching here is a genuine code
+        // fault (a bad method name, a malformed stored date), not a routine
+        // data condition. Previously this was a WARN, which let an invalid
+        // method call fail silently - the save succeeded, next_review_date was
+        // quietly left empty, and the only visible symptom was an unrelated
+        // test assertion failing. Include the record so the row is findable.
+        gs.error(
+            'IPP Derive Next Review Date: unable to derive next_review_date for ' +
+            (current.getValue('uci_number') || current.getUniqueValue()) +
+            ' (ipp_type=' + ippType + ', ipp_meeting_date=' + meetingDate + ') - ' + e
+        );
+    }
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-08 05:26:06</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>41615d854ea84c0d95b0ba9fa2a31d4c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>IPP Derive Next Review Date</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+        <sys_update_name>sys_script_41615d854ea84c0d95b0ba9fa2a31d4c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-08 05:26:06</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=41615d854ea84c0d95b0ba9fa2a31d4c"/>
+</record_update>

@@ -1,0 +1,729 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Individual Program Plan" section_id="160fbebfb26b447cbea4578360413e06" sys_domain="global" table="x_snc_dds_person_0_ipp" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>751ca862b27944bc919e0d1622e88df0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>legal_name</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>8bf35963134e4f4c8a3240d0559c36de</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>preferred_name</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>b87512428e45489da48224848886c5db</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>uci_number</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>74dcdd1fe6494d4984fba5fb31a85a27</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>date_of_birth</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>75c4af9e17254dafab9c1cb551650061</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ipp_status</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>b9166653f9a24c4aab405930511363c2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ipp_type</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>683ab3a2ec4a4fa2b77c7461060849e8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>template_version</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>65a65da70c72469a81425ee245ffd05d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ipp_meeting_date</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>d00a54e933534d14a91d4e48a6f22a5d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>date_of_review</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>4acd681c8d0a444985cd4655ba1e8775</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>e42aa097fe914cf795c15f6141baea88</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>next_review_date</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>e64fb5c919c547cb862ae3ec2e34d47f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>meeting_format</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>29c6ac3bb13649cb9555ad326cb49a60</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>preferred_language</element>
+            <position>13</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>b09e3d7603a64e30bb81d5fa41cdc685</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>copy_language</element>
+            <position>14</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>bb55605658a646c998f965ec64983815</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>living_arrangement</element>
+            <position>15</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>6bfd0d06e4ef45b99d5af8c64280d986</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>federal_funding_source</element>
+            <position>16</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>8bf06e35def74ec4809fbbfb0c27810a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>federal_funding_type</element>
+            <position>17</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>00a1539340c8456a8dc0cfb3988dc0ef</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>migration_flag</element>
+            <position>18</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>49b5738c924044b8aa04cd9dd5ed945a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>legacy_status</element>
+            <position>19</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>b175840ab3e64aca9c46284197fcdb3a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>20</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>986cc09547fb4ec2b3bf3c719119ceb8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>amendment_reason</element>
+            <position>21</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>b2b83baaeab640ee97bb70348cc53b90</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>things_you_should_know</element>
+            <position>22</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>077b3ed27b554cf28424e7ffef837a21</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>like_and_admire</element>
+            <position>23</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>0c8498c4f0574b778bf21fb4549118d3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>successes_to_share</element>
+            <position>24</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>942cfe5e82164324925a464c928dcf34</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>meeting_location_desc</element>
+            <position>25</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>bc1ee87adda0421294f2f36f72832203</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>person_role_in_plan</element>
+            <position>26</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>d088d209460c4c108470bebc6db0b510</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>who_else_helped</element>
+            <position>27</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>aa0369822231498fa5ec02cdd722a8d2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>short_term_goals</element>
+            <position>28</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>913ac919d4854903a381093f2d2c1c67</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>long_term_goals</element>
+            <position>29</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>04352b05ada54f29b0552c8f5ee7dade</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>how_person_communicates</element>
+            <position>30</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>39ee7fd235ea4a94b085710fd669ebc2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>how_to_communicate_with_person</element>
+            <position>31</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>55c26f63e9c445a390e47949facbfa75</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>decision_support_by_area</element>
+            <position>32</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>194f9f61eeac483bba7a4de06596c0f5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>decision_assist_people</element>
+            <position>33</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>900bc849374c4451ba9cf8c0f58f58d5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>emergency_prep_plan</element>
+            <position>34</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>78bb8d356dc34ab99275691c136269e7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>emergency_contacts_info</element>
+            <position>35</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>ab76dcc1fc0b4611a52c17ec00951346</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>emergency_important_info</element>
+            <position>36</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>b2f043a2481c4229ad6387f632d1892d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.begin_split</element>
+            <position>37</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>77b40f7ee6ee40919f914aacd6a543af</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type>.begin_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>agreement_result</element>
+            <position>38</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>34066b5cbe2d4323a51180710804a7d4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>followup_meeting_requested</element>
+            <position>39</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>986b677dced2447ead84a9aa389b4483</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>followup_meeting_date</element>
+            <position>40</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>3ce3ea2ca81e443eb5e126a5476182f1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>41</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>f3bef84fd6704b4886fcb6050b8f37af</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>noa_requested</element>
+            <position>42</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>51ecf808e58c4814865ddb19c4cb9a0d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>settings_exception_flag</element>
+            <position>43</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>2eab7d39b7a14cfeb81fab9e9150211b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>transportation_plan_flag</element>
+            <position>44</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>cc7f70c7edec43c4a00bd4cf984b1e16</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>45</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>9b5dc40946434358ac0e3c6dcd9f9196</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>disagreed_services</element>
+            <position>46</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>ed7b19c095044e0dbd2a7ef4685677db</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>settings_exception_life_areas</element>
+            <position>47</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>166ea7ae1ad9491ab90f0327e8d44653</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>transportation_plan_details</element>
+            <position>48</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>c8dcec7696904fd4b60a710554a0def8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>acknowledgement_notes</element>
+            <position>49</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-09 03:33:09</sys_created_on>
+            <sys_id>ad43eebae3054a0ebdc28fb493907eb9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Individual Program Plan" display_value="Individual Program Plan" name="x_snc_dds_person_0_ipp" sys_domain="global" view="Default view">160fbebfb26b447cbea4578360413e06</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-09 03:33:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Individual Program Plan</caption>
+            <header>false</header>
+            <name>x_snc_dds_person_0_ipp</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-08 05:26:15</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>160fbebfb26b447cbea4578360413e06</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_dds_person_0_ipp</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="California DDS Individual Program Plan" source="x_snc_dds_person_0">5a48f6412b019f14b7b1f93a5e91bf47</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="California DDS Individual Program Plan">5a48f6412b019f14b7b1f93a5e91bf47</sys_scope>
+            <sys_update_name>sys_ui_section_160fbebfb26b447cbea4578360413e06</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-08 05:26:15</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>
